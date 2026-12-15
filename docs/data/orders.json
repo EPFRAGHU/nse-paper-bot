@@ -196,5 +196,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T14:37",
+  "symbol": "BEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 425.45,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
