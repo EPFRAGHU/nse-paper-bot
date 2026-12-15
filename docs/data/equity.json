@@ -28,5 +28,11 @@
   "cash": 100000.0,
   "positions_value": 0.0,
   "equity": 100000.0
+ },
+ {
+  "time": "2026-12-15T10:07",
+  "cash": 100000.0,
+  "positions_value": 0.0,
+  "equity": 100000.0
  }
 ]
