@@ -1,62 +1,44 @@
 {
- "as_of": "2026-12-15T14:52",
+ "as_of": "2026-12-15T15:07",
  "status": "ok",
- "last_run": "2026-12-15T14:52",
+ "last_run": "2026-12-15T15:07",
  "halted": false,
  "stop_file": false,
  "errors": [],
  "capital": 100000.0,
- "cash": 4471.3,
- "equity": 99709.2,
+ "cash": 99554.42,
+ "equity": 99554.42,
  "peak": 100217.3,
- "max_drawdown_pct": 0.51,
- "realised_today": 0.0,
- "unrealised": -290.8,
- "net_since_start": 0,
- "charges_total": 0,
- "week_net": 0.0,
+ "max_drawdown_pct": 0.66,
+ "realised_today": -445.58,
+ "unrealised": 0,
+ "net_since_start": -445.58,
+ "charges_total": 101.08,
+ "week_net": -445.58,
  "week_target": 2000.0,
- "positions": [
+ "positions": [],
+ "runs_today": 26,
+ "runs_expected": 25,
+ "stats": {
+  "trades": 2,
+  "win_rate": 0.0,
+  "avg_r": -0.56,
+  "profit_factor": 0.0,
+  "best_day": -445.58,
+  "worst_day": -445.58
+ },
+ "daily": [
   {
-   "day": "2026-12-15",
-   "entry": 9571.5,
-   "entry_time": "2026-12-15T10:22",
-   "last_bar": "2026-12-15T14:45:00",
-   "qty": 5,
-   "signal_close": 9550.0,
-   "stop": 9500.5,
-   "symbol": "APOLLOHOSP",
-   "target": 9713.5,
-   "ltp": 9542.5,
-   "unrealised": -145.0,
-   "risk": 355.0
-  },
-  {
-   "day": "2026-12-15",
-   "entry": 2648.4,
-   "entry_time": "2026-12-15T10:52",
-   "last_bar": "2026-12-15T14:45:00",
-   "qty": 18,
-   "signal_close": 2647.0,
-   "stop": 2622.0,
-   "symbol": "TCS",
-   "target": 2701.2,
-   "ltp": 2640.300048828125,
-   "unrealised": -145.8,
-   "risk": 475.2
+   "date": "2026-12-15",
+   "net": -445.58
   }
  ],
- "runs_today": 25,
- "runs_expected": 24,
- "stats": {
-  "trades": 0,
-  "win_rate": null,
-  "avg_r": null,
-  "profit_factor": null,
-  "best_day": null,
-  "worst_day": null
- },
- "daily": [],
- "weekly": [],
+ "weekly": [
+  {
+   "week": "2026-W51",
+   "net": -445.58,
+   "target": 2000.0
+  }
+ ],
  "day": "2026-12-15"
 }

@@ -218,5 +218,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T15:00",
+  "symbol": "APOLLOHOSP",
+  "side": "SELL",
+  "qty": 5.0,
+  "price": 9535.0,
+  "value": 47675.0,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-15T15:00",
+  "symbol": "TCS",
+  "side": "SELL",
+  "qty": 18.0,
+  "price": 2639.39990234375,
+  "value": 47509.2,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
  }
 ]
