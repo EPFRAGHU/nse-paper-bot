@@ -3,6 +3,7 @@ import argparse
 import json
 import os
 import sys
+import time as _clock
 from datetime import datetime, time, timedelta
 
 import notify
@@ -12,6 +13,7 @@ from nsebot.engine import equity, new_state, run
 from nsebot.records import EQUITY_FIELDS, ORDER_FIELDS, TRADE_FIELDS, append_csv
 
 OPEN_RUN, CLOSE_RUN = time(9, 7), time(15, 40)
+FETCH_BUDGET = 240  # seconds for all Yahoo fetches in one run
 
 
 def now_ist():
@@ -68,11 +70,20 @@ def main(argv=None):
         symbols = [s.strip() for s in f if s.strip() and not s.startswith("#")]
     old = {x["symbol"] for x in st["positions"] if x["day"] < now.date().isoformat()}
     bars, errors = {}, ([note] if note else [])
-    for sym in sorted(set(symbols) | {x["symbol"] for x in st["positions"]}):
+    held = {x["symbol"] for x in st["positions"]}
+    deadline = _clock.monotonic() + FETCH_BUDGET  # the job is killed at 10 min: leave time to export and push
+    for sym in sorted(held) + sorted(set(symbols) - held):  # held positions first
+        if _clock.monotonic() > deadline:
+            errors.append(f"{sym}: skipped, fetch time budget used up")
+            continue
         try:
-            bars[sym] = data.completed(data.fetch_bars(sym, "5d" if sym in old else "1d"), now)
+            bs = data.completed(data.fetch_bars(sym, "5d" if sym in old else "1d"), now)
         except data.DataError as e:
             errors.append(str(e))
+            continue
+        bars[sym] = bs
+        if now.time() >= time(9, 30) and not any(b.t.date() == now.date() for b in bs):
+            errors.append(f"{sym}: no bars for today")
     if not bars:
         st.update(status="data error", errors=errors, last_run=now.isoformat(timespec="minutes"))
         save_state(p("state.json"), st)
@@ -82,6 +93,8 @@ def main(argv=None):
     was_halted = st["halted"]
     orders, trades = run(st, bars, now, stop_file=os.path.exists(p("STOP")))
     st["errors"] = errors
+    if now.time() >= time(9, 30) and not any(b.t.date() == now.date() for bs in bars.values() for b in bs):
+        st["status"] = "data error"  # Yahoo answered but with nothing for today: say so, never "ok"
     append_csv(p("orders.csv"), orders, ORDER_FIELDS)
     append_csv(p("trades.csv"), trades, TRADE_FIELDS)
     eq = equity(st)

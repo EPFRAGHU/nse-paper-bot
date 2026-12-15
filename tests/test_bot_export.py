@@ -92,3 +92,17 @@ def test_runs_expected():
 def test_week_target_default(root):
     s = build(str(root), datetime(2026, 12, 15, 10, 0))["summary"]
     assert s["week_target"] == 2000.0 and s["positions"] == [] and s["stats"]["trades"] == 0
+
+
+def test_fetch_budget_used_up_is_data_error(root, monkeypatch, fake_fetch):
+    monkeypatch.setattr(bot, "FETCH_BUDGET", -1)
+    bot.main(["--once", "--now", "2026-12-15 09:52", "--root", str(root)])
+    st = json.loads((root / "state.json").read_text())
+    assert st["status"] == "data error" and len(st["errors"]) == 2 and "budget" in st["errors"][0]
+
+
+def test_no_bars_today_is_data_error(root, monkeypatch):
+    monkeypatch.setattr(data, "fetch_bars", lambda s, rng="1d", timeout=10: [])
+    bot.main(["--once", "--now", "2026-12-15 09:52", "--root", str(root)])
+    st = json.loads((root / "state.json").read_text())
+    assert st["status"] == "data error" and st["errors"] == ["RELIANCE: no bars for today", "TCS: no bars for today"]

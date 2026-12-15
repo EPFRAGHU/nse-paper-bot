@@ -32,8 +32,8 @@ def parse_chart(doc):
     bars = []
     for i, ts in enumerate(r.get("timestamp") or []):
         o, h, l, c = (q.get(k, [None] * (i + 1))[i] for k in ("open", "high", "low", "close"))
-        if None in (o, h, l, c):
-            continue  # Yahoo leaves some NSE bars empty: never a price
+        if None in (o, h, l, c) or min(o, h, l, c) <= 0 or h < l:
+            continue  # Yahoo leaves some NSE bars empty or zeroed: never a price
         t = datetime.utcfromtimestamp(ts) + IST
         if t.second or t.minute % 5:
             continue  # the live tick, off the 5-minute grid
@@ -52,7 +52,7 @@ def _get(url, timeout):
         return json.loads(resp.read().decode("utf-8"))
 
 
-def fetch_bars(symbol, rng="1d", timeout=20):
+def fetch_bars(symbol, rng="1d", timeout=10):
     last = None
     for host, wait in (("query1", 0), ("query2", 0), ("query2", 5)):
         if wait:

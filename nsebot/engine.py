@@ -1,5 +1,5 @@
 """Paper-trading engine: pure function of (state, completed bars, now IST). No I/O."""
-from datetime import date, datetime, time
+from datetime import date, datetime, time, timedelta
 
 from .market import charges
 from .strategy import (entry_price, first_signal, is_stale, opening_range, size, stop_fill, stop_price,
@@ -48,7 +48,8 @@ def _exits(state, bars, now, today):
         if not hit and (now.date() > pday or now.time() >= FLAT_BY):
             if not day_bars:
                 continue  # no price for that day yet: try again next run
-            if now.date() == pday and day_bars[-1].t.time() < FLAT_BAR:
+            later = any(b.t.date() == pday and b.t.time() >= FLAT_BY for b in bars.get(sym, []))
+            if now.date() == pday and day_bars[-1].t.time() < FLAT_BAR and not later and now.time() < time(15, 10):
                 continue  # the 14:55 bar is not in yet: next run squares off at its close
             reason = "flat-by 15:00" if now.date() == pday else "auto square-off (late run)"
             hit = (day_bars[-1].c, "SQUARE-OFF", reason, f"{pos['day']}T15:00")
@@ -90,7 +91,9 @@ def _entries(state, bars, now, today):
         fill, stop = entry_price(last.c), stop_price(hi, lo)
         at_risk = state["realised_today"] + sum((p["stop"] - p["entry"]) * p["qty"] for p in state["positions"])
         q, reason = 0, None
-        if state["entries_today"] >= MAX_ENTRIES:
+        if now - (last.t + timedelta(minutes=5)) > timedelta(minutes=10):
+            reason = "stale data"  # Yahoo lags for this stock: its last close is not a price we could get now
+        elif state["entries_today"] >= MAX_ENTRIES:
             reason = "entry cap"
         elif len(state["positions"]) >= MAX_POSITIONS:
             reason = "position cap"

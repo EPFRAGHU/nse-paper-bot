@@ -186,3 +186,29 @@ def test_replay_after_missed_runs(reliance_1215):
     for i in range(1, len(later) + 1):  # one run per new bar, as if no run was missed
         t2 += run(st2, {"RELIANCE": base + later[:i]}, at(11, 7))[1]
     assert t1 == t2 and t1[0]["exit_reason"] == "target" and st1["cash"] == st2["cash"]
+
+
+# ---------------------------------------------------------------- review fixes
+
+def test_zero_price_bar_is_dropped():
+    from nsebot.data import parse_chart
+    ts = int((datetime(2026, 12, 15, 9, 15) - datetime(1970, 1, 1, 5, 30)).total_seconds())
+    doc = {"chart": {"result": [{"timestamp": [ts, ts + 300, ts + 600],
+                                 "indicators": {"quote": [{"open": [100, 0.0, 101], "high": [101, 0.0, 100],
+                                                           "low": [99, 0.0, 102], "close": [100, 0.0, 101],
+                                                           "volume": [1, 1, 1]}]}}]}}
+    assert [b.t.time() for b in parse_chart(doc)] == [time(9, 15)]  # zero bar and high<low bar dropped
+
+
+def test_entry_skipped_when_symbol_data_lags():
+    st = new_state()
+    orders, _ = run(st, {"A": brk()}, at(10, 22))  # last completed bar 09:35, ended 09:40
+    assert summary(orders) == [("A", "BUY", "SKIPPED", "stale data")] and st["positions"] == []
+
+
+def test_flat_by_without_1455_bar_after_1510(entered):
+    st, base = entered
+    early = flat_day()[:-2]  # data only to 14:45
+    orders, trades = run(st, {"RELIANCE": base + early}, at(15, 22))
+    assert [(o["type"], o["price"], o["reason"]) for o in orders] == [("SQUARE-OFF", 1240.0, "flat-by 15:00")]
+    assert st["positions"] == []
