@@ -9,5 +9,27 @@
   "type": "MARKET",
   "status": "FILLED",
   "reason": "breakout 10:10"
+ },
+ {
+  "time": "2026-12-15T10:52",
+  "symbol": "TCS",
+  "side": "BUY",
+  "qty": 18.0,
+  "price": 2648.4,
+  "value": 47671.2,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 10:45"
+ },
+ {
+  "time": "2026-12-15T10:52",
+  "symbol": "EICHERMOT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 8382.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
