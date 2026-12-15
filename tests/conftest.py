@@ -5,7 +5,7 @@ from datetime import date, datetime, time, timedelta
 
 import pytest
 
-from nsebot.data import Bar, parse_chart
+from backend.market_data.yahoo import Bar, parse_chart
 
 FIXTURE = os.path.join(os.path.dirname(__file__), "fixtures", "RELIANCE-60d5m.json.gz")
 

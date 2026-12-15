@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from next_slot import MAX_WAIT, next_slot, wait_seconds
+from backend.scheduler import MAX_WAIT, next_slot, wait_seconds
 
 
 def test_next_slot_in_session():

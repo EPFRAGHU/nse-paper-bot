@@ -4,8 +4,9 @@ from datetime import date, datetime, time
 import pytest
 
 from conftest import mk_day
-from nsebot.data import Bar
-from nsebot.engine import new_state, run
+from backend.market_data.yahoo import Bar
+from backend.paper_execution.engine import run
+from backend.portfolio.state import new_state
 
 D = date(2026, 12, 15)
 
@@ -191,7 +192,7 @@ def test_replay_after_missed_runs(reliance_1215):
 # ---------------------------------------------------------------- review fixes
 
 def test_zero_price_bar_is_dropped():
-    from nsebot.data import parse_chart
+    from backend.market_data.yahoo import parse_chart
     ts = int((datetime(2026, 12, 15, 9, 15) - datetime(1970, 1, 1, 5, 30)).total_seconds())
     doc = {"chart": {"result": [{"timestamp": [ts, ts + 300, ts + 600],
                                  "indicators": {"quote": [{"open": [100, 0.0, 101], "high": [101, 0.0, 100],

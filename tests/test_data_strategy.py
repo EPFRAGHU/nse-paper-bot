@@ -3,9 +3,10 @@ from datetime import date, datetime, time
 import pytest
 
 from conftest import fixture_day, load_fixture, mk_day
-from nsebot.data import completed, parse_chart, yahoo_url
-from nsebot.strategy import (entry_price, first_signal, is_stale, opening_range, size, stop_fill,
-                             stop_price, target_price)
+from backend.market_data.yahoo import completed, parse_chart, yahoo_url
+from backend.risk_management.sizing import size
+from backend.strategies.orb import (entry_price, first_signal, is_stale, opening_range, stop_fill,
+                                   stop_price, target_price)
 
 
 def _ts(h, m, s=0):

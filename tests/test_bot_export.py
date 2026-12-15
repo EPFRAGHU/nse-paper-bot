@@ -6,16 +6,18 @@ import pytest
 
 import bot
 from conftest import FIXTURE, mk_day
-from export_dashboard import build, runs_expected
-from nsebot import data
-from nsebot.records import read_csv
+from backend.market_data import yahoo as data
+from backend.reporting.export import build, runs_expected
+from backend.reporting.records import read_csv
 
 ROOT_UNIVERSE = "RELIANCE\nTCS\n"
 
 
 @pytest.fixture
 def root(tmp_path):
-    (tmp_path / "universe.txt").write_text(ROOT_UNIVERSE)
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "universe.txt").write_text(ROOT_UNIVERSE)
+    (tmp_path / "database").mkdir()
     return tmp_path
 
 
@@ -30,21 +32,21 @@ def fake_fetch(monkeypatch, reliance_1215):
 
 def test_holiday_run_changes_nothing(root):
     assert bot.main(["--once", "--now", "2026-12-25 10:07", "--root", str(root)]) == 0
-    assert list(root.iterdir()) == [root / "universe.txt"]
+    assert sorted(p.relative_to(root).as_posix() for p in root.rglob("*")) == ["config", "config/universe.txt", "database"]
 
 
 def test_outside_hours_writes_nothing(root):
     assert bot.main(["--once", "--now", "2026-12-15 08:37", "--root", str(root)]) == 0
-    assert list(root.iterdir()) == [root / "universe.txt"]
+    assert sorted(p.relative_to(root).as_posix() for p in root.rglob("*")) == ["config", "config/universe.txt", "database"]
 
 
 def test_full_run_writes_records(root, fake_fetch):
     assert bot.main(["--once", "--now", "2026-12-15 09:52", "--root", str(root)]) == 0
-    o = read_csv(root / "orders.csv")
+    o = read_csv(root / "database" / "orders.csv")
     assert (o[0]["symbol"], o[0]["qty"], o[0]["price"]) == ("RELIANCE", "40", "1228.5")
-    st = json.loads((root / "state.json").read_text())
+    st = json.loads((root / "database" / "state.json").read_text())
     assert st["status"] == "ok" and st["errors"] == []
-    assert len(read_csv(root / "equity.csv")) == 1
+    assert len(read_csv(root / "database" / "equity.csv")) == 1
 
 
 def test_partial_fetch_failure(root, monkeypatch, reliance_1215):
@@ -54,7 +56,7 @@ def test_partial_fetch_failure(root, monkeypatch, reliance_1215):
         return reliance_1215
     monkeypatch.setattr(data, "fetch_bars", f)
     bot.main(["--once", "--now", "2026-12-15 09:52", "--root", str(root)])
-    st = json.loads((root / "state.json").read_text())
+    st = json.loads((root / "database" / "state.json").read_text())
     assert st["status"] == "ok" and st["errors"] == ["TCS: HTTP 404"] and len(st["positions"]) == 1
 
 
@@ -63,9 +65,9 @@ def test_total_fetch_failure(root, monkeypatch):
         raise data.DataError(f"{sym}: HTTP 429")
     monkeypatch.setattr(data, "fetch_bars", f)
     bot.main(["--once", "--now", "2026-12-15 09:52", "--root", str(root)])
-    st = json.loads((root / "state.json").read_text())
+    st = json.loads((root / "database" / "state.json").read_text())
     assert st["status"] == "data error" and st["cash"] == 100000.0 and st["positions"] == []
-    assert not (root / "orders.csv").exists()
+    assert not (root / "database" / "orders.csv").exists()
 
 
 def test_summary_after_one_win(root, monkeypatch, reliance_1215):
@@ -97,12 +99,12 @@ def test_week_target_default(root):
 def test_fetch_budget_used_up_is_data_error(root, monkeypatch, fake_fetch):
     monkeypatch.setattr(bot, "FETCH_BUDGET", -1)
     bot.main(["--once", "--now", "2026-12-15 09:52", "--root", str(root)])
-    st = json.loads((root / "state.json").read_text())
+    st = json.loads((root / "database" / "state.json").read_text())
     assert st["status"] == "data error" and len(st["errors"]) == 2 and "budget" in st["errors"][0]
 
 
 def test_no_bars_today_is_data_error(root, monkeypatch):
     monkeypatch.setattr(data, "fetch_bars", lambda s, rng="1d", timeout=10: [])
     bot.main(["--once", "--now", "2026-12-15 09:52", "--root", str(root)])
-    st = json.loads((root / "state.json").read_text())
+    st = json.loads((root / "database" / "state.json").read_text())
     assert st["status"] == "data error" and st["errors"] == ["RELIANCE: no bars for today", "TCS: no bars for today"]

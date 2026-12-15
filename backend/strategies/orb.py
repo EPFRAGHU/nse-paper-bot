@@ -1,8 +1,7 @@
 """Opening-range breakout: levels and sizing."""
-import math
 from datetime import time
 
-from .market import charges, round_to_tick
+from ..instruments.ticks import round_to_tick
 
 RANGE_BARS = (time(9, 15), time(9, 20), time(9, 25))
 
@@ -39,13 +38,3 @@ def stop_fill(price):
 
 def is_stale(fill, signal_close, stop):
     return fill > signal_close + 0.5 * (signal_close - stop) or fill <= stop
-
-
-def size(entry, stop, cash, risk=1000.0, cap=50000.0):
-    per = entry - stop
-    if per <= 0:
-        return 0
-    q = int(risk // per)
-    while q > 0 and q * per + charges(q * entry, q * stop)["total"] > risk:
-        q -= 1
-    return max(0, min(q, math.floor(cap / entry), math.floor(cash / entry)))

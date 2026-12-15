@@ -7,9 +7,9 @@ import sys
 from collections import OrderedDict
 from datetime import date, datetime, time, timedelta
 
-from nsebot.calendar import is_trading_day, load_extra
-from nsebot.engine import equity, new_state
-from nsebot.records import read_csv
+from backend.instruments.calendar import is_trading_day, load_extra
+from backend.portfolio.state import equity, load_state
+from backend.reporting.records import read_csv
 
 NUM = {"qty", "price", "value", "entry_price", "exit_price", "gross", "charges", "net", "r",
        "cash", "positions_value", "equity"}
@@ -38,11 +38,8 @@ def _week(d):
 
 def build(root, now):
     p = lambda n: os.path.join(root, n)  # noqa: E731
-    st = new_state()
-    if os.path.exists(p("state.json")):
-        with open(p("state.json"), encoding="utf-8") as f:
-            st = json.load(f)
-    orders, trades, eqrows = _rows(p("orders.csv")), _rows(p("trades.csv")), _rows(p("equity.csv"))
+    st = load_state(p("database/state.json"))
+    orders, trades, eqrows = (_rows(p(f"database/{n}.csv")) for n in ("orders", "trades", "equity"))
     lp = st["last_prices"]
     positions = []
     for x in st["positions"]:
@@ -89,7 +86,7 @@ def build(root, now):
         "charges_total": round(sum(t["charges"] for t in trades), 2),
         "week_net": weekly.get(this_wk, {}).get("net", 0.0), "week_target": week_target,
         "positions": positions, "runs_today": st["runs_today"] if st.get("day") == now.date().isoformat() else 0,
-        "runs_expected": runs_expected(now, load_extra(p("holidays.json"))),
+        "runs_expected": runs_expected(now, load_extra(p("config/holidays.json"))),
         "stats": stats, "daily": [{"date": d, "net": v} for d, v in daily.items()],
         "weekly": list(weekly.values()), "day": st.get("day"),
     }
@@ -97,11 +94,7 @@ def build(root, now):
 
 
 def main(root="."):
-    st_path = os.path.join(root, "state.json")
-    last = None
-    if os.path.exists(st_path):
-        with open(st_path, encoding="utf-8") as f:
-            last = json.load(f).get("last_run")
+    last = load_state(os.path.join(root, "database", "state.json")).get("last_run")
     # data time = the last run, so the export is deterministic between runs
     now = datetime.fromisoformat(last) if last else datetime.utcnow() + timedelta(hours=5, minutes=30)
     out = build(root, now)
@@ -110,7 +103,7 @@ def main(root="."):
     for name, obj in out.items():
         with open(os.path.join(d, f"{name}.json"), "w", encoding="utf-8") as f:
             json.dump(obj, f, indent=1)
-    shutil.copyfile(os.path.join(root, "dashboard.html"), os.path.join(root, "docs", "index.html"))
+    shutil.copyfile(os.path.join(root, "frontend", "dashboard", "dashboard.html"), os.path.join(root, "docs", "index.html"))
     print(f"exported {len(out['orders'])} orders, {len(out['trades'])} trades, {len(out['equity'])} equity rows")
 
 

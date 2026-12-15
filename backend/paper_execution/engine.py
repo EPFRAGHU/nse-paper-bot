@@ -1,23 +1,13 @@
 """Paper-trading engine: pure function of (state, completed bars, now IST). No I/O."""
 from datetime import date, datetime, time, timedelta
 
-from .market import charges
-from .strategy import (entry_price, first_signal, is_stale, opening_range, size, stop_fill, stop_price,
-                       target_price)
-
-MAX_ENTRIES, MAX_POSITIONS, DAILY_LOSS, HALT_DD = 3, 2, 2000.0, 0.90
-LAST_SIGNAL_BAR, FLAT_BAR, FLAT_BY = time(14, 40), time(14, 55), time(15, 0)
-
-
-def new_state(capital=100000.0):
-    return {"capital": capital, "cash": capital, "peak": capital, "halted": False, "day": None,
-            "entries_today": 0, "realised_today": 0.0, "done": [], "positions": [], "runs_today": 0,
-            "last_run": None, "status": "new", "errors": [], "last_prices": {}}
-
-
-def equity(state):
-    lp = state["last_prices"]
-    return round(state["cash"] + sum(p["qty"] * lp.get(p["symbol"], p["entry"]) for p in state["positions"]), 2)
+from ..portfolio.state import equity
+from ..risk_management.limits import (DAILY_LOSS, FLAT_BAR, FLAT_BY, HALT_DD, LAST_SIGNAL_BAR,
+                                      MAX_ENTRIES, MAX_POSITIONS)
+from ..risk_management.sizing import size
+from ..strategies.orb import (entry_price, first_signal, is_stale, opening_range, stop_fill, stop_price,
+                              target_price)
+from .charges import charges
 
 
 def _order(t, sym, side, qty, price, typ, status, reason=""):

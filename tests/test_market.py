@@ -1,7 +1,8 @@
 from datetime import date
 
-from nsebot.calendar import is_trading_day
-from nsebot.market import charges, round_to_tick
+from backend.instruments.calendar import is_trading_day
+from backend.instruments.ticks import round_to_tick
+from backend.paper_execution.charges import charges
 
 
 def test_round_to_tick():

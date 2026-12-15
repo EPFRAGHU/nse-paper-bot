@@ -3,8 +3,8 @@ Slots: :07 :22 :37 :52 from 09:07 to 15:37 IST on NSE trading days. A wait longe
 last is capped, so the chain bridges nights and weekends with idle runs (the bot ignores them)."""
 from datetime import datetime, time, timedelta
 
-from nsebot.calendar import is_trading_day, load_extra
-from nsebot.data import IST
+from backend.instruments.calendar import is_trading_day, load_extra
+from backend.market_data.yahoo import IST
 
 MAX_WAIT = 20700  # 5h45m: a GitHub job may run 6h
 
@@ -27,4 +27,4 @@ def wait_seconds(now_ist, extra=None):
 
 
 if __name__ == "__main__":
-    print(wait_seconds(datetime.utcnow() + IST, load_extra()))
+    print(wait_seconds(datetime.utcnow() + IST, load_extra("config/holidays.json")))
