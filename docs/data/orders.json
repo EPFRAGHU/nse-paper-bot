@@ -53,5 +53,38 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T11:37",
+  "symbol": "INFY",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1183.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T11:37",
+  "symbol": "COALINDIA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 388.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T11:37",
+  "symbol": "GRASIM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3164.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
