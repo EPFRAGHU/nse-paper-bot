@@ -185,5 +185,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T13:52",
+  "symbol": "INDIGO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 5803.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
