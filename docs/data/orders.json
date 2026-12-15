@@ -97,5 +97,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T12:22",
+  "symbol": "SBILIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1808.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
