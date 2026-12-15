@@ -58,3 +58,28 @@ jobs:
       - name: Test alert
         if: ${{ inputs.test_alert }}
         run: python notify.py "nse-paper-bot test alert"
+
+  # Backup for GitHub's cron, which is often late or skipped: each run waits for the next
+  # 15-minute slot and starts the following run itself (workflow_dispatch by GITHUB_TOKEN is allowed
+  # to start runs). The concurrency group keeps at most one run waiting, so chains never pile up.
+  next:
+    needs: tick
+    if: ${{ always() && !inputs.check_data }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Wait for the next slot, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          s=$(python next_slot.py)
+          echo "next run in ${s}s"
+          sleep "$s"
+          gh workflow run paper-bot.yml --ref main
