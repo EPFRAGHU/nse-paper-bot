@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "time": "2026-12-15T10:22",
+  "symbol": "APOLLOHOSP",
+  "side": "BUY",
+  "qty": 5.0,
+  "price": 9571.5,
+  "value": 47857.5,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 10:10"
+ }
+]
