@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NSE Paper Bot</title>
+<style>
+:root{--bg:#0b0e11;--panel:#12161c;--line:#232a33;--text:#d7dde4;--dim:#7d8896;--up:#2ebd85;--down:#f6465d;--warn:#f0b90b;--acc:#4ea1ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:13px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:8px}
+header h1{font-size:15px;margin:0;letter-spacing:.04em}
+header .tag{color:var(--warn);border:1px solid var(--warn);padding:1px 6px;border-radius:3px;font-size:11px;margin-left:8px}
+main{padding:12px 16px;display:grid;gap:12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.tile,.panel{background:var(--panel);border:1px solid var(--line);border-radius:4px}
+.tile{padding:8px 10px}
+.tile .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.tile .v{font-size:17px;margin-top:2px}
+.bar{height:5px;background:var(--line);border-radius:3px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--up)}
+.panel h2{font-size:12px;margin:0;padding:8px 10px;border-bottom:1px solid var(--line);color:var(--dim);text-transform:uppercase;letter-spacing:.06em;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.panel .body{padding:8px 10px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{padding:4px 8px;text-align:right;border-bottom:1px solid var(--line)}
+th{color:var(--dim);font-weight:normal;font-size:11px}
+th:first-child,td:first-child,td.l,th.l{text-align:left}
+.up{color:var(--up)}.down{color:var(--down)}.dim{color:var(--dim)}.warn{color:var(--warn)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:12px}
+.health{display:flex;gap:18px;flex-wrap:wrap}
+.health b{font-weight:normal;color:var(--dim)}
+.pill{padding:1px 7px;border-radius:3px;border:1px solid currentColor}
+input,select,button{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:3px;padding:2px 6px;font:inherit}
+button{cursor:pointer}
+svg{width:100%;display:block}
+footer{padding:14px 16px;color:var(--dim);border-top:1px solid var(--line);text-align:center}
+.empty{color:var(--dim);padding:6px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>NSE PAPER BOT <span class="tag">PAPER</span></h1>
+  <div class="dim" id="clock"></div>
+</header>
+<main>
+  <section class="tiles" id="tiles"></section>
+  <section class="panel"><h2>Bot health</h2><div class="body health" id="health"></div></section>
+  <section class="panel"><h2>Open positions</h2><div class="body" id="positions"></div></section>
+  <section class="panel"><h2><span>Order book</span><span><select id="ordScope"><option value="today">Today</option><option value="all">All history</option></select> <button id="ordPrev">&lsaquo;</button> <span id="ordPage"></span> <button id="ordNext">&rsaquo;</button></span></h2><div class="body" id="orders"></div></section>
+  <section class="panel"><h2><span>Trade book</span><span><input id="fDate" type="date"> <input id="fSym" placeholder="symbol" size="10"></span></h2><div class="body" id="trades"></div></section>
+  <section class="grid2">
+    <div class="panel"><h2>Equity curve</h2><div class="body" id="eqChart"></div></div>
+    <div class="panel"><h2>Daily net P&amp;L</h2><div class="body" id="dayChart"></div></div>
+    <div class="panel"><h2>Weekly net vs 2% target</h2><div class="body" id="weekChart"></div></div>
+    <div class="panel"><h2>Stats</h2><div class="body" id="stats"></div></div>
+  </section>
+</main>
+<footer>Paper trading. Not investment advice.</footer>
+<script>
+const RAW = "https://raw.githubusercontent.com/EPFRAGHU/nse-paper-bot/main/docs/data/";
+const D = {summary: null, orders: [], trades: [], equity: []};
+let ordPage = 0;
+const PAGE = 25;
+
+const inr = (x, d = 2) => x == null || isNaN(x) ? "–" : "₹" + Number(x).toLocaleString("en-IN", {minimumFractionDigits: d, maximumFractionDigits: d});
+const num = (x, d = 2) => x == null || isNaN(x) ? "–" : Number(x).toLocaleString("en-IN", {minimumFractionDigits: d, maximumFractionDigits: d});
+const cls = x => x > 0 ? "up" : x < 0 ? "down" : "";
+const signed = x => x == null ? "–" : `<span class="${cls(x)}">${x > 0 ? "+" : ""}${inr(x)}</span>`;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const istNow = () => new Date(Date.now() + 330 * 60000);  // read with getUTC* only
+const iso = d => d.toISOString().slice(0, 10);
+const hm = s => s ? String(s).replace("T", " ").slice(0, 16) : "–";
+
+async function get(name) {
+  for (const url of [RAW + name + ".json?t=" + Date.now(), "data/" + name + ".json?t=" + Date.now()]) {
+    try { const r = await fetch(url, {cache: "no-store"}); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  return null;
+}
+
+function table(cols, rows, empty) {
+  if (!rows.length) return `<div class="empty">${empty}</div>`;
+  return "<table><thead><tr>" + cols.map(c => `<th class="${c[2] || ""}">${c[0]}</th>`).join("") + "</tr></thead><tbody>" +
+    rows.map(r => "<tr>" + cols.map(c => `<td class="${c[2] || ""}">${c[1](r)}</td>`).join("") + "</tr>").join("") + "</tbody></table>";
+}
+
+function expectedRuns(now) {
+  const day = now.getUTCDay();
+  if (day === 0 || day === 6) return 0;
+  const m = now.getUTCHours() * 60 + now.getUTCMinutes();
+  const start = 9 * 60 + 7, end = Math.min(m, 15 * 60 + 37);
+  return end < start ? 0 : Math.floor((end - start) / 15) + 1;
+}
+
+function tiles(s) {
+  const pct = s.week_target ? Math.max(0, Math.min(100, s.week_net / s.week_target * 100)) : 0;
+  const t = [
+    ["Equity", inr(s.equity)], ["Cash", inr(s.cash)], ["Realised today", signed(s.realised_today)],
+    ["Unrealised", signed(s.unrealised)],
+    ["Week P&L vs target", `${signed(s.week_net)} <span class="dim">/ ${inr(s.week_target, 0)}</span><div class="bar"><i style="width:${pct}%"></i></div>`],
+    ["Charges paid", inr(s.charges_total)], ["Net since start", signed(s.net_since_start)],
+    ["Max drawdown", `<span class="${s.max_drawdown_pct > 0 ? "down" : ""}">${num(s.max_drawdown_pct)}%</span>`],
+  ];
+  document.getElementById("tiles").innerHTML = t.map(([k, v]) => `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+}
+
+function health(s) {
+  const now = istNow(), today = iso(now);
+  const exp = expectedRuns(now);
+  const runs = s.day === today ? s.runs_today : 0;
+  let status = s.status;
+  const mins = now.getUTCHours() * 60 + now.getUTCMinutes();
+  if (status === "ok" && (exp === 0 || mins > 15 * 60 + 40)) status = "market closed";
+  const bad = (status !== "ok" && status !== "market closed") || runs < exp || s.stop_file;
+  const color = bad ? "warn" : "up";
+  const errs = (s.errors || []).length;
+  document.getElementById("health").innerHTML = [
+    `<span><b>Status</b> <span class="pill ${color}">${esc(status)}${s.halted ? " · HALTED" : ""}${s.stop_file ? " · STOP file" : ""}</span></span>`,
+    `<span><b>Last run</b> ${hm(s.last_run)} IST</span>`,
+    `<span><b>Runs today</b> <span class="${runs < exp ? "warn" : ""}">${runs} / ${exp} expected</span></span>`,
+    `<span><b>Data</b> Yahoo 5-min bars (free, can lag)</span>`,
+    `<span><b>Fetch errors</b> <span class="${errs ? "warn" : ""}" title="${esc((s.errors || []).join("\n"))}">${errs}</span></span>`,
+  ].join("");
+}
+
+function positions(s) {
+  document.getElementById("positions").innerHTML = table([
+    ["Symbol", r => esc(r.symbol), "l"], ["Qty", r => r.qty], ["Avg", r => num(r.entry)], ["LTP", r => num(r.ltp)],
+    ["Unrealised", r => signed(r.unrealised)], ["Stop", r => num(r.stop)], ["Target", r => num(r.target)],
+    ["Risk", r => inr(r.risk)], ["Entry time", r => hm(r.entry_time)],
+  ], s.positions || [], "No open positions.");
+}
+
+function orders() {
+  const today = iso(istNow());
+  const scope = document.getElementById("ordScope").value;
+  let rows = [...D.orders].reverse();
+  if (scope === "today") rows = rows.filter(r => String(r.time).startsWith(today));
+  const pages = Math.max(1, Math.ceil(rows.length / PAGE));
+  ordPage = Math.min(ordPage, pages - 1);
+  document.getElementById("ordPage").textContent = `${ordPage + 1}/${pages}`;
+  document.getElementById("orders").innerHTML = table([
+    ["Time (IST)", r => hm(r.time), "l"], ["Symbol", r => esc(r.symbol), "l"],
+    ["Side", r => `<span class="${r.side === "BUY" ? "up" : "down"}">${r.side}</span>`, "l"],
+    ["Qty", r => r.qty], ["Price", r => num(r.price)], ["Value", r => inr(r.value)], ["Type", r => esc(r.type), "l"],
+    ["Status", r => `<span class="${r.status === "FILLED" ? "" : "dim"}">${r.status}</span>`, "l"], ["Reason", r => esc(r.reason), "l"],
+  ], rows.slice(ordPage * PAGE, ordPage * PAGE + PAGE), scope === "today" ? "No orders today." : "No orders yet.");
+}
+
+function trades() {
+  const fd = document.getElementById("fDate").value, fs = document.getElementById("fSym").value.trim().toUpperCase();
+  const rows = [...D.trades].reverse().filter(r => (!fd || r.date === fd) && (!fs || String(r.symbol).includes(fs)));
+  document.getElementById("trades").innerHTML = table([
+    ["Date", r => r.date, "l"], ["Symbol", r => esc(r.symbol), "l"], ["Qty", r => r.qty],
+    ["Entry", r => `${num(r.entry_price)} <span class="dim">${hm(r.entry_time).slice(11)}</span>`],
+    ["Exit", r => `${num(r.exit_price)} <span class="dim">${hm(r.exit_time).slice(11)}</span>`],
+    ["Exit reason", r => esc(r.exit_reason), "l"], ["Gross", r => signed(r.gross)], ["Charges", r => inr(r.charges)],
+    ["Net", r => signed(r.net)], ["R", r => `<span class="${cls(r.r)}">${num(r.r)}</span>`],
+  ], rows, "No closed trades yet.");
+}
+
+function lineChart(el, pts, base) {
+  if (pts.length < 2) { el.innerHTML = '<div class="empty">Not enough data yet.</div>'; return; }
+  const W = 600, H = 200, P = 34;
+  const ys = pts.map(p => p.y).concat(base == null ? [] : [base]);
+  const lo = Math.min(...ys), hi = Math.max(...ys), sp = hi - lo || 1;
+  const x = i => P + i * (W - P - 6) / (pts.length - 1), y = v => H - 18 - (v - lo) / sp * (H - 30);
+  const path = pts.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p.y).toFixed(1)}`).join("");
+  const last = pts[pts.length - 1].y;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">
+    ${base == null ? "" : `<line x1="${P}" x2="${W}" y1="${y(base)}" y2="${y(base)}" stroke="#7d8896" stroke-dasharray="3 3"/>`}
+    <path d="${path}" fill="none" stroke="${last >= (base ?? pts[0].y) ? "#2ebd85" : "#f6465d"}" stroke-width="1.6"/>
+    <text x="2" y="12" fill="#7d8896" font-size="10">${num(hi, 0)}</text><text x="2" y="${H - 18}" fill="#7d8896" font-size="10">${num(lo, 0)}</text>
+    <text x="${P}" y="${H - 3}" fill="#7d8896" font-size="10">${esc(pts[0].label)}</text>
+    <text x="${W - 4}" y="${H - 3}" fill="#7d8896" font-size="10" text-anchor="end">${esc(pts[pts.length - 1].label)}</text></svg>`;
+}
+
+function barChart(el, items, targetKey) {
+  if (!items.length) { el.innerHTML = '<div class="empty">No closed trades yet.</div>'; return; }
+  const W = 600, H = 200, P = 34;
+  const vals = items.flatMap(i => [i.net, targetKey ? i[targetKey] : 0, 0]);
+  const lo = Math.min(...vals), hi = Math.max(...vals), sp = hi - lo || 1;
+  const y = v => 10 + (hi - v) / sp * (H - 40);
+  const bw = Math.max(4, Math.min(40, (W - P) / items.length - 4));
+  const bars = items.map((it, i) => {
+    const x = P + i * (W - P) / items.length, y0 = y(0), y1 = y(it.net);
+    const t = targetKey ? `<line x1="${x - 2}" x2="${x + bw + 2}" y1="${y(it[targetKey])}" y2="${y(it[targetKey])}" stroke="#f0b90b" stroke-width="2"/>` : "";
+    return `<rect x="${x}" y="${Math.min(y0, y1)}" width="${bw}" height="${Math.max(1, Math.abs(y1 - y0))}" fill="${it.net >= 0 ? "#2ebd85" : "#f6465d"}"><title>${esc(it.label)}: ${inr(it.net)}</title></rect>${t}`;
+  }).join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}"><line x1="${P}" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="#232a33"/>${bars}
+    <text x="2" y="14" fill="#7d8896" font-size="10">${num(hi, 0)}</text><text x="2" y="${H - 28}" fill="#7d8896" font-size="10">${num(lo, 0)}</text>
+    <text x="${P}" y="${H - 3}" fill="#7d8896" font-size="10">${esc(items[0].label)}</text>
+    <text x="${W - 4}" y="${H - 3}" fill="#7d8896" font-size="10" text-anchor="end">${esc(items[items.length - 1].label)}</text></svg>`;
+}
+
+function stats(s) {
+  const st = s.stats || {};
+  const rows = [
+    ["Trades", st.trades ?? 0], ["Win rate", st.win_rate == null ? "–" : num(st.win_rate * 100, 1) + "%"],
+    ["Average R", num(st.avg_r)], ["Profit factor", num(st.profit_factor)],
+    ["Best day", signed(st.best_day)], ["Worst day", signed(st.worst_day)],
+    ["Peak equity", inr(s.peak)], ["Starting capital", inr(s.capital, 0)],
+  ];
+  document.getElementById("stats").innerHTML = "<table>" + rows.map(([k, v]) => `<tr><td class="l dim">${k}</td><td>${v}</td></tr>`).join("") + "</table>";
+}
+
+function render() {
+  const s = D.summary;
+  if (!s) { document.getElementById("health").innerHTML = '<span class="warn">Could not load data.</span>'; return; }
+  tiles(s); health(s); positions(s); orders(); trades(); stats(s);
+  const eq = [{y: s.capital, label: "start"}].concat(D.equity.map(r => ({y: r.equity, label: hm(r.time)})));
+  lineChart(document.getElementById("eqChart"), eq, s.capital);
+  barChart(document.getElementById("dayChart"), (s.daily || []).map(d => ({net: d.net, label: d.date})));
+  barChart(document.getElementById("weekChart"), (s.weekly || []).map(w => ({net: w.net, target: w.target, label: w.week})), "target");
+}
+
+async function load() {
+  const [s, o, t, e] = await Promise.all(["summary", "orders", "trades", "equity"].map(get));
+  if (s) Object.assign(D, {summary: s, orders: o || [], trades: t || [], equity: e || []});
+  render();
+}
+
+function tick() { document.getElementById("clock").textContent = istNow().toISOString().replace("T", " ").slice(0, 19) + " IST"; }
+document.getElementById("ordScope").onchange = () => { ordPage = 0; orders(); };
+document.getElementById("ordPrev").onclick = () => { ordPage = Math.max(0, ordPage - 1); orders(); };
+document.getElementById("ordNext").onclick = () => { ordPage++; orders(); };
+document.getElementById("fDate").onchange = trades;
+document.getElementById("fSym").oninput = trades;
+tick(); setInterval(tick, 1000);
+load(); setInterval(load, 60000);
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+ "as_of": null,
+ "status": "new",
+ "last_run": null,
+ "halted": false,
+ "stop_file": false,
+ "errors": [],
+ "capital": 100000.0,
+ "cash": 100000.0,
+ "equity": 100000.0,
+ "peak": 100000.0,
+ "max_drawdown_pct": 0.0,
+ "realised_today": 0.0,
+ "unrealised": 0,
+ "net_since_start": 0,
+ "charges_total": 0,
+ "week_net": 0.0,
+ "week_target": 2000.0,
+ "positions": [],
+ "runs_today": 0,
+ "runs_expected": 0,
+ "stats": {
+  "trades": 0,
+  "win_rate": null,
+  "avg_r": null,
+  "profit_factor": null,
+  "best_day": null,
+  "worst_day": null
+ },
+ "daily": [],
+ "weekly": [],
+ "day": null
+}
