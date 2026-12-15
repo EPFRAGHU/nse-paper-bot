@@ -86,5 +86,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T12:07",
+  "symbol": "HDFCLIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 610.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
