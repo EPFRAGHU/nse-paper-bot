@@ -207,5 +207,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-15T14:52",
+  "symbol": "DRREDDY",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1388.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
