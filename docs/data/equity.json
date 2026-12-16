@@ -256,5 +256,11 @@
   "cash": 49715.94,
   "positions_value": 48625.4,
   "equity": 98341.34
+ },
+ {
+  "time": "2026-12-16T12:52",
+  "cash": 49715.94,
+  "positions_value": 48673.5,
+  "equity": 98389.44
  }
 ]
