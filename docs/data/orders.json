@@ -284,5 +284,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-16T09:40",
+  "symbol": "JIOFIN",
+  "side": "SELL",
+  "qty": 233.0,
+  "price": 212.43,
+  "value": 49496.19,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
  }
 ]

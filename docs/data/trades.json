@@ -26,5 +26,19 @@
   "charges": 50.45,
   "net": -212.45,
   "r": -0.45
+ },
+ {
+  "date": "2026-12-16",
+  "symbol": "JIOFIN",
+  "qty": 233.0,
+  "entry_time": "2026-12-16T09:37",
+  "entry_price": 213.44,
+  "exit_time": "2026-12-16T09:40",
+  "exit_price": 212.43,
+  "exit_reason": "stop",
+  "gross": -235.33,
+  "charges": 52.59,
+  "net": -287.92,
+  "r": -1.37
  }
 ]

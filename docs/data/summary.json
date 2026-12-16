@@ -1,71 +1,61 @@
 {
- "as_of": "2026-12-16T09:37",
+ "as_of": "2026-12-16T09:52",
  "status": "ok",
- "last_run": "2026-12-16T09:37",
+ "last_run": "2026-12-16T09:52",
  "halted": false,
  "stop_file": false,
  "errors": [],
  "capital": 100000.0,
- "cash": 196.9,
- "equity": 99498.79,
+ "cash": 49640.5,
+ "equity": 99050.5,
  "peak": 100217.3,
- "max_drawdown_pct": 0.72,
- "realised_today": 0.0,
- "unrealised": -55.63,
- "net_since_start": -445.58,
- "charges_total": 101.08,
- "week_net": -445.58,
+ "max_drawdown_pct": 1.16,
+ "realised_today": -287.92,
+ "unrealised": -216.0,
+ "net_since_start": -733.5,
+ "charges_total": 153.67,
+ "week_net": -733.5,
  "week_target": 2000.0,
  "positions": [
   {
    "day": "2026-12-16",
    "entry": 413.55,
    "entry_time": "2026-12-16T09:37",
-   "last_bar": "2026-12-16T09:30:00",
+   "last_bar": "2026-12-16T09:45:00",
    "qty": 120,
    "signal_close": 413.29998779296875,
    "stop": 410.35,
    "symbol": "ETERNAL",
    "target": 419.95,
-   "ltp": 413.29998779296875,
-   "unrealised": -30.0,
+   "ltp": 411.75,
+   "unrealised": -216.0,
    "risk": 384.0
-  },
-  {
-   "day": "2026-12-16",
-   "entry": 213.44,
-   "entry_time": "2026-12-16T09:37",
-   "last_bar": "2026-12-16T09:30:00",
-   "qty": 233,
-   "signal_close": 213.3300018310547,
-   "stop": 212.54,
-   "symbol": "JIOFIN",
-   "target": 215.24,
-   "ltp": 213.3300018310547,
-   "unrealised": -25.63,
-   "risk": 209.7
   }
  ],
- "runs_today": 3,
- "runs_expected": 3,
+ "runs_today": 4,
+ "runs_expected": 4,
  "stats": {
-  "trades": 2,
+  "trades": 3,
   "win_rate": 0.0,
-  "avg_r": -0.56,
+  "avg_r": -0.83,
   "profit_factor": 0.0,
-  "best_day": -445.58,
+  "best_day": -287.92,
   "worst_day": -445.58
  },
  "daily": [
   {
    "date": "2026-12-15",
    "net": -445.58
+  },
+  {
+   "date": "2026-12-16",
+   "net": -287.92
   }
  ],
  "weekly": [
   {
    "week": "2026-W51",
-   "net": -445.58,
+   "net": -733.5,
    "target": 2000.0
   }
  ],
