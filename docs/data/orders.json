@@ -240,5 +240,49 @@
   "type": "SQUARE-OFF",
   "status": "FILLED",
   "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-16T09:37",
+  "symbol": "ETERNAL",
+  "side": "BUY",
+  "qty": 120.0,
+  "price": 413.55,
+  "value": 49626.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-16T09:37",
+  "symbol": "JIOFIN",
+  "side": "BUY",
+  "qty": 233.0,
+  "price": 213.44,
+  "value": 49731.52,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-16T09:37",
+  "symbol": "NESTLEIND",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1290.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-16T09:37",
+  "symbol": "TATACONSUM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1151.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
