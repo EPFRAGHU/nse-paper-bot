@@ -449,5 +449,38 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-16T10:52",
+  "symbol": "HINDALCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 933.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-16T10:52",
+  "symbol": "NTPC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 320.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-16T10:52",
+  "symbol": "ULTRACEMCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 12187.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
