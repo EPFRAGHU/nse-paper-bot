@@ -295,5 +295,60 @@
   "type": "SL-M",
   "status": "FILLED",
   "reason": "stop"
+ },
+ {
+  "time": "2026-12-16T09:50",
+  "symbol": "ETERNAL",
+  "side": "SELL",
+  "qty": 120.0,
+  "price": 410.1,
+  "value": 49212.0,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-16T10:07",
+  "symbol": "TATASTEEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 163.03,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "stale"
+ },
+ {
+  "time": "2026-12-16T10:07",
+  "symbol": "JSWSTEEL",
+  "side": "BUY",
+  "qty": 37.0,
+  "price": 1326.6,
+  "value": 49084.2,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:50"
+ },
+ {
+  "time": "2026-12-16T10:07",
+  "symbol": "MAXHEALTH",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1112.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-16T10:07",
+  "symbol": "GRASIM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3159.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
