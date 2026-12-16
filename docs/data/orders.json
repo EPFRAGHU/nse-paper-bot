@@ -515,5 +515,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-16T13:07",
+  "symbol": "HINDUNILVR",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2189.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
