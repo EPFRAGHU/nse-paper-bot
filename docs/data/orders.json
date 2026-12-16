@@ -504,5 +504,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-16T12:07",
+  "symbol": "BHARTIARTL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2022.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
