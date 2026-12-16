@@ -54,5 +54,19 @@
   "charges": 52.36,
   "net": -466.36,
   "r": -1.21
+ },
+ {
+  "date": "2026-12-16",
+  "symbol": "JSWSTEEL",
+  "qty": 37.0,
+  "entry_time": "2026-12-16T10:07",
+  "entry_price": 1326.6,
+  "exit_time": "2026-12-16T13:45",
+  "exit_price": 1310.9,
+  "exit_reason": "stop",
+  "gross": -580.9,
+  "charges": 51.68,
+  "net": -632.58,
+  "r": -1.14
  }
 ]
