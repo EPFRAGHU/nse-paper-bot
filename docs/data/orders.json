@@ -790,5 +790,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T11:07",
+  "symbol": "APOLLOHOSP",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 9605.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
