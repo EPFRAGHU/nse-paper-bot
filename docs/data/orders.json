@@ -713,5 +713,60 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:37",
+  "symbol": "HDFCBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 872.75,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:37",
+  "symbol": "INFY",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1117.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:37",
+  "symbol": "POWERGRID",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 265.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:37",
+  "symbol": "DRREDDY",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1378.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:37",
+  "symbol": "TATACONSUM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1155.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
