@@ -581,5 +581,49 @@
   "type": "MARKET",
   "status": "FILLED",
   "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-17T09:52",
+  "symbol": "SBIN",
+  "side": "BUY",
+  "qty": 44.0,
+  "price": 1082.6,
+  "value": 47634.4,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:35"
+ },
+ {
+  "time": "2026-12-17T09:52",
+  "symbol": "TCS",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2558.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-17T09:52",
+  "symbol": "MAXHEALTH",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1118.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-17T09:52",
+  "symbol": "KOTAKBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 520.55,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
