@@ -900,5 +900,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T15:00",
+  "symbol": "SBIN",
+  "side": "SELL",
+  "qty": 44.0,
+  "price": 1085.5,
+  "value": 47762.0,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
  }
 ]

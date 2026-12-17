@@ -96,5 +96,19 @@
   "charges": 52.21,
   "net": -271.21,
   "r": -1.41
+ },
+ {
+  "date": "2026-12-17",
+  "symbol": "SBIN",
+  "qty": 44.0,
+  "entry_time": "2026-12-17T09:52",
+  "entry_price": 1082.6,
+  "exit_time": "2026-12-17T15:00",
+  "exit_price": 1085.5,
+  "exit_reason": "flat-by 15:00",
+  "gross": 127.6,
+  "charges": 50.6,
+  "net": 77.0,
+  "r": 0.23
  }
 ]
