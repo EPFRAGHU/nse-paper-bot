@@ -867,5 +867,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T14:07",
+  "symbol": "ETERNAL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 408.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
