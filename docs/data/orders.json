@@ -658,5 +658,60 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:05",
+  "symbol": "ICICIBANK",
+  "side": "SELL",
+  "qty": 30.0,
+  "price": 1638.1,
+  "value": 49143.0,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-17T10:22",
+  "symbol": "TRENT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3219.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:22",
+  "symbol": "TECHM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 945.95,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:22",
+  "symbol": "CIPLA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1521.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T10:22",
+  "symbol": "ULTRACEMCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 11978.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
