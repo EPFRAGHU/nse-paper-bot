@@ -823,5 +823,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-17T12:07",
+  "symbol": "ITC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 298.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
