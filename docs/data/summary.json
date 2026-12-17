@@ -1,59 +1,59 @@
 {
- "as_of": "2026-12-17T09:52",
+ "as_of": "2026-12-17T10:07",
  "status": "ok",
- "last_run": "2026-12-17T09:52",
+ "last_run": "2026-12-17T10:07",
  "halted": false,
  "stop_file": false,
  "errors": [],
  "capital": 100000.0,
- "cash": 790.76,
- "equity": 97992.81,
+ "cash": 834.79,
+ "equity": 98037.39,
  "peak": 100217.3,
  "max_drawdown_pct": 2.22,
- "realised_today": 0.0,
- "unrealised": -174.75,
- "net_since_start": -1832.44,
- "charges_total": 257.71,
- "week_net": -1832.44,
+ "realised_today": -336.37,
+ "unrealised": 206.2,
+ "net_since_start": -2168.81,
+ "charges_total": 310.28,
+ "week_net": -2168.81,
  "week_target": 2000.0,
  "positions": [
   {
    "day": "2026-12-17",
-   "entry": 385.6,
-   "entry_time": "2026-12-17T09:37",
-   "last_bar": "2026-12-17T09:45:00",
-   "qty": 129,
-   "signal_close": 385.3999938964844,
-   "stop": 383.6,
-   "symbol": "COALINDIA",
-   "target": 389.6,
-   "ltp": 384.45001220703125,
-   "unrealised": -148.35,
-   "risk": 258.0
-  },
-  {
-   "day": "2026-12-17",
    "entry": 1082.6,
    "entry_time": "2026-12-17T09:52",
-   "last_bar": "2026-12-17T09:45:00",
+   "last_bar": "2026-12-17T10:00:00",
    "qty": 44,
    "signal_close": 1080.4000244140625,
    "stop": 1075.0,
    "symbol": "SBIN",
    "target": 1097.8,
-   "ltp": 1082.0,
-   "unrealised": -26.4,
+   "ltp": 1087.9000244140625,
+   "unrealised": 233.2,
    "risk": 334.4
+  },
+  {
+   "day": "2026-12-17",
+   "entry": 1645.4,
+   "entry_time": "2026-12-17T10:07",
+   "last_bar": "2026-12-17T10:00:00",
+   "qty": 30,
+   "signal_close": 1644.5,
+   "stop": 1639.0,
+   "symbol": "ICICIBANK",
+   "target": 1658.2,
+   "ltp": 1644.5,
+   "unrealised": -27.0,
+   "risk": 192.0
   }
  ],
- "runs_today": 4,
- "runs_expected": 4,
+ "runs_today": 5,
+ "runs_expected": 5,
  "stats": {
-  "trades": 5,
+  "trades": 6,
   "win_rate": 0.0,
-  "avg_r": -0.97,
+  "avg_r": -1.02,
   "profit_factor": 0.0,
-  "best_day": -445.58,
+  "best_day": -336.37,
   "worst_day": -1386.86
  },
  "daily": [
@@ -64,12 +64,16 @@
   {
    "date": "2026-12-16",
    "net": -1386.86
+  },
+  {
+   "date": "2026-12-17",
+   "net": -336.37
   }
  ],
  "weekly": [
   {
    "week": "2026-W51",
-   "net": -1832.44,
+   "net": -2168.81,
    "target": 2000.0
   }
  ],

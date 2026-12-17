@@ -625,5 +625,38 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-17T09:55",
+  "symbol": "COALINDIA",
+  "side": "SELL",
+  "qty": 129.0,
+  "price": 383.4,
+  "value": 49458.6,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-17T10:07",
+  "symbol": "ICICIBANK",
+  "side": "BUY",
+  "qty": 30.0,
+  "price": 1645.4,
+  "value": 49362.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 10:00"
+ },
+ {
+  "time": "2026-12-17T10:07",
+  "symbol": "AXISBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1441.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]

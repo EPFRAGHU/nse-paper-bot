@@ -68,5 +68,19 @@
   "charges": 51.68,
   "net": -632.58,
   "r": -1.14
+ },
+ {
+  "date": "2026-12-17",
+  "symbol": "COALINDIA",
+  "qty": 129.0,
+  "entry_time": "2026-12-17T09:37",
+  "entry_price": 385.6,
+  "exit_time": "2026-12-17T09:55",
+  "exit_price": 383.4,
+  "exit_reason": "stop",
+  "gross": -283.8,
+  "charges": 52.57,
+  "net": -336.37,
+  "r": -1.3
  }
 ]
