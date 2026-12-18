@@ -1120,5 +1120,38 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:37",
+  "symbol": "RELIANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1251.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:37",
+  "symbol": "MARUTI",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 13521.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:37",
+  "symbol": "BAJAJFINSV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1861.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
