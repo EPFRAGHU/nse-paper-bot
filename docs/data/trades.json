@@ -124,5 +124,33 @@
   "charges": 52.13,
   "net": 408.67,
   "r": 1.77
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "INFY",
+  "qty": 44.0,
+  "entry_time": "2026-12-18T09:52",
+  "entry_price": 1104.6,
+  "exit_time": "2026-12-18T15:00",
+  "exit_price": 1099.4000244140625,
+  "exit_reason": "flat-by 15:00",
+  "gross": -228.8,
+  "charges": 51.39,
+  "net": -280.19,
+  "r": -0.72
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "INDIGO",
+  "qty": 8.0,
+  "entry_time": "2026-12-18T11:37",
+  "entry_price": 5545.5,
+  "exit_time": "2026-12-18T15:00",
+  "exit_price": 5578.0,
+  "exit_reason": "flat-by 15:00",
+  "gross": 260.0,
+  "charges": 47.21,
+  "net": 212.79,
+  "r": 0.72
  }
 ]

@@ -1318,5 +1318,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-18T15:00",
+  "symbol": "INFY",
+  "side": "SELL",
+  "qty": 44.0,
+  "price": 1099.4000244140625,
+  "value": 48373.6,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-18T15:00",
+  "symbol": "INDIGO",
+  "side": "SELL",
+  "qty": 8.0,
+  "price": 5578.0,
+  "value": 44624.0,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
  }
 ]
