@@ -1065,5 +1065,60 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:22",
+  "symbol": "BSE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4219.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:22",
+  "symbol": "TECHM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 947.55,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:22",
+  "symbol": "BAJFINANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1085.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:22",
+  "symbol": "MAXHEALTH",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1135.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:22",
+  "symbol": "SBILIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1821.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
