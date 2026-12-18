@@ -1263,5 +1263,27 @@
   "type": "LIMIT",
   "status": "FILLED",
   "reason": "target"
+ },
+ {
+  "time": "2026-12-18T11:37",
+  "symbol": "INDIGO",
+  "side": "BUY",
+  "qty": 8.0,
+  "price": 5545.5,
+  "value": 44364.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 11:30"
+ },
+ {
+  "time": "2026-12-18T11:37",
+  "symbol": "HDFCBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 876.55,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
