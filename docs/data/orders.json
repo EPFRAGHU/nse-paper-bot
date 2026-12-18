@@ -911,5 +911,16 @@
   "type": "SQUARE-OFF",
   "status": "FILLED",
   "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-18T09:37",
+  "symbol": "CIPLA",
+  "side": "BUY",
+  "qty": 32.0,
+  "price": 1527.4,
+  "value": 48876.8,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
  }
 ]
