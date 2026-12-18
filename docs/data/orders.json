@@ -922,5 +922,93 @@
   "type": "MARKET",
   "status": "FILLED",
   "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-18T09:52",
+  "symbol": "INFY",
+  "side": "BUY",
+  "qty": 44.0,
+  "price": 1104.6,
+  "value": 48602.4,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:35"
+ },
+ {
+  "time": "2026-12-18T09:52",
+  "symbol": "TCS",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2497.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T09:52",
+  "symbol": "SUNPHARMA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2110.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T09:52",
+  "symbol": "HINDALCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 931.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T09:52",
+  "symbol": "JSWSTEEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1319.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T09:52",
+  "symbol": "ONGC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 216.24,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T09:52",
+  "symbol": "POWERGRID",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 267.55,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T09:52",
+  "symbol": "NTPC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 319.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
