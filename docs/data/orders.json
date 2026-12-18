@@ -1010,5 +1010,60 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:07",
+  "symbol": "BAJAJ-AUTO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 10401.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:07",
+  "symbol": "KOTAKBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 521.05,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:07",
+  "symbol": "APOLLOHOSP",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 9624.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:07",
+  "symbol": "NESTLEIND",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1307.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:07",
+  "symbol": "GRASIM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3123.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
