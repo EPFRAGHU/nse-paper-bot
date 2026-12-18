@@ -1252,5 +1252,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T11:05",
+  "symbol": "CIPLA",
+  "side": "SELL",
+  "qty": 32.0,
+  "price": 1541.8,
+  "value": 49337.6,
+  "type": "LIMIT",
+  "status": "FILLED",
+  "reason": "target"
  }
 ]
