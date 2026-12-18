@@ -1153,5 +1153,60 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:52",
+  "symbol": "LT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4348.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:52",
+  "symbol": "TRENT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3234.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:52",
+  "symbol": "TITAN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4711.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:52",
+  "symbol": "EICHERMOT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 8434.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T10:52",
+  "symbol": "COALINDIA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 388.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
