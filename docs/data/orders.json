@@ -1208,5 +1208,49 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T11:07",
+  "symbol": "SBIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1092.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T11:07",
+  "symbol": "BEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 423.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T11:07",
+  "symbol": "ASIANPAINT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2555.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-18T11:07",
+  "symbol": "TATACONSUM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1152.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
