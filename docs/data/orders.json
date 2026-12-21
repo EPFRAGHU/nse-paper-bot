@@ -1406,5 +1406,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-21T12:00",
+  "symbol": "INFY",
+  "side": "SELL",
+  "qty": 44.0,
+  "price": 1110.6,
+  "value": 48866.4,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-21T12:07",
+  "symbol": "APOLLOHOSP",
+  "side": "BUY",
+  "qty": 5.0,
+  "price": 9658.0,
+  "value": 48290.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 11:50"
  }
 ]

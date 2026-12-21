@@ -152,5 +152,19 @@
   "charges": 47.21,
   "net": 212.79,
   "r": 0.72
+ },
+ {
+  "date": "2026-12-21",
+  "symbol": "INFY",
+  "qty": 44.0,
+  "entry_time": "2026-12-21T09:52",
+  "entry_price": 1118.0,
+  "exit_time": "2026-12-21T12:00",
+  "exit_price": 1110.6,
+  "exit_reason": "stop",
+  "gross": -325.6,
+  "charges": 51.96,
+  "net": -377.56,
+  "r": -1.26
  }
 ]

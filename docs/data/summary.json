@@ -1,58 +1,58 @@
 {
- "as_of": "2026-12-21T11:52",
+ "as_of": "2026-12-21T12:07",
  "status": "ok",
- "last_run": "2026-12-21T11:52",
+ "last_run": "2026-12-21T12:07",
  "halted": false,
  "stop_file": false,
  "errors": [],
  "capital": 100000.0,
- "cash": 2049.25,
- "equity": 97817.45,
+ "cash": 2573.69,
+ "equity": 97649.69,
  "peak": 100217.3,
  "max_drawdown_pct": 2.6,
- "realised_today": 0.0,
- "unrealised": -160.8,
- "net_since_start": -2021.75,
- "charges_total": 563.82,
- "week_net": 0.0,
+ "realised_today": -377.56,
+ "unrealised": 49.0,
+ "net_since_start": -2399.31,
+ "charges_total": 615.78,
+ "week_net": -377.56,
  "week_target": 1959.57,
  "positions": [
   {
    "day": "2026-12-21",
-   "entry": 1118.0,
-   "entry_time": "2026-12-21T09:52",
-   "last_bar": "2026-12-21T11:45:00",
-   "qty": 44,
-   "signal_close": 1118.5999755859375,
-   "stop": 1111.2,
-   "symbol": "INFY",
-   "target": 1131.6,
-   "ltp": 1113.800048828125,
-   "unrealised": -184.8,
-   "risk": 299.2
-  },
-  {
-   "day": "2026-12-21",
    "entry": 4673.7,
    "entry_time": "2026-12-21T09:52",
-   "last_bar": "2026-12-21T11:45:00",
+   "last_bar": "2026-12-21T12:00:00",
    "qty": 10,
    "signal_close": 4675.89990234375,
    "stop": 4649.3,
    "symbol": "TITAN",
    "target": 4722.5,
-   "ltp": 4676.10009765625,
-   "unrealised": 24.0,
+   "ltp": 4681.10009765625,
+   "unrealised": 74.0,
    "risk": 244.0
+  },
+  {
+   "day": "2026-12-21",
+   "entry": 9658.0,
+   "entry_time": "2026-12-21T12:07",
+   "last_bar": "2026-12-21T12:00:00",
+   "qty": 5,
+   "signal_close": 9667.0,
+   "stop": 9591.5,
+   "symbol": "APOLLOHOSP",
+   "target": 9791.0,
+   "ltp": 9653.0,
+   "unrealised": -25.0,
+   "risk": 332.5
   }
  ],
- "runs_today": 11,
- "runs_expected": 12,
+ "runs_today": 12,
+ "runs_expected": 13,
  "stats": {
-  "trades": 11,
-  "win_rate": 0.2727,
-  "avg_r": -0.5,
-  "profit_factor": 0.26,
+  "trades": 12,
+  "win_rate": 0.25,
+  "avg_r": -0.57,
+  "profit_factor": 0.23,
   "best_day": 341.27,
   "worst_day": -1386.86
  },
@@ -72,6 +72,10 @@
   {
    "date": "2026-12-18",
    "net": 341.27
+  },
+  {
+   "date": "2026-12-21",
+   "net": -377.56
   }
  ],
  "weekly": [
@@ -79,6 +83,11 @@
    "week": "2026-W51",
    "net": -2021.75,
    "target": 2000.0
+  },
+  {
+   "week": "2026-W52",
+   "net": -377.56,
+   "target": 1959.57
   }
  ],
  "day": "2026-12-21"
