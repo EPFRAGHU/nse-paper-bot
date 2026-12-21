@@ -1362,5 +1362,27 @@
   "type": "MARKET",
   "status": "FILLED",
   "reason": "breakout 09:40"
+ },
+ {
+  "time": "2026-12-21T10:07",
+  "symbol": "SUNPHARMA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2182.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-21T10:07",
+  "symbol": "TRENT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3201.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
