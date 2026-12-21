@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-18T15:37",
+ "as_of": "2026-12-21T09:29",
  "status": "ok",
- "last_run": "2026-12-18T15:37",
+ "last_run": "2026-12-21T09:29",
  "halted": false,
  "stop_file": false,
  "errors": [],
@@ -10,15 +10,15 @@
  "equity": 97978.25,
  "peak": 100217.3,
  "max_drawdown_pct": 2.6,
- "realised_today": 341.27,
+ "realised_today": 0.0,
  "unrealised": 0,
  "net_since_start": -2021.75,
  "charges_total": 563.82,
- "week_net": -2021.75,
- "week_target": 2000.0,
+ "week_net": 0.0,
+ "week_target": 1959.57,
  "positions": [],
- "runs_today": 27,
- "runs_expected": 27,
+ "runs_today": 1,
+ "runs_expected": 2,
  "stats": {
   "trades": 11,
   "win_rate": 0.2727,
@@ -52,5 +52,5 @@
    "target": 2000.0
   }
  ],
- "day": "2026-12-18"
+ "day": "2026-12-21"
 }
