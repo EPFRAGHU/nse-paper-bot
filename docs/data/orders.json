@@ -1384,5 +1384,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-21T11:07",
+  "symbol": "BHARTIARTL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2017.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-21T11:07",
+  "symbol": "HDFCLIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 598.95,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
