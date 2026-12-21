@@ -180,5 +180,19 @@
   "charges": 50.98,
   "net": -408.48,
   "r": -1.23
+ },
+ {
+  "date": "2026-12-21",
+  "symbol": "TITAN",
+  "qty": 10.0,
+  "entry_time": "2026-12-21T09:52",
+  "entry_price": 4673.7,
+  "exit_time": "2026-12-21T14:15",
+  "exit_price": 4722.5,
+  "exit_reason": "target",
+  "gross": 488.0,
+  "charges": 49.87,
+  "net": 438.13,
+  "r": 1.8
  }
 ]
