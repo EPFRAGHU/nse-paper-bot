@@ -1340,5 +1340,27 @@
   "type": "SQUARE-OFF",
   "status": "FILLED",
   "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-21T09:52",
+  "symbol": "INFY",
+  "side": "BUY",
+  "qty": 44.0,
+  "price": 1118.0,
+  "value": 49192.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:40"
+ },
+ {
+  "time": "2026-12-21T09:52",
+  "symbol": "TITAN",
+  "side": "BUY",
+  "qty": 10.0,
+  "price": 4673.7,
+  "value": 46737.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:40"
  }
 ]
