@@ -1439,5 +1439,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-21T13:52",
+  "symbol": "M&M",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3484.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
