@@ -166,5 +166,19 @@
   "charges": 51.96,
   "net": -377.56,
   "r": -1.26
+ },
+ {
+  "date": "2026-12-21",
+  "symbol": "APOLLOHOSP",
+  "qty": 5.0,
+  "entry_time": "2026-12-21T12:07",
+  "entry_price": 9658.0,
+  "exit_time": "2026-12-21T13:50",
+  "exit_price": 9586.5,
+  "exit_reason": "stop",
+  "gross": -357.5,
+  "charges": 50.98,
+  "net": -408.48,
+  "r": -1.23
  }
 ]

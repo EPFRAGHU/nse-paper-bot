@@ -1,58 +1,44 @@
 {
- "as_of": "2026-12-21T13:52",
+ "as_of": "2026-12-21T14:07",
  "status": "ok",
- "last_run": "2026-12-21T13:52",
+ "last_run": "2026-12-21T14:07",
  "halted": false,
  "stop_file": false,
  "errors": [],
  "capital": 100000.0,
- "cash": 2573.69,
- "equity": 97717.69,
+ "cash": 50455.21,
+ "equity": 97560.21,
  "peak": 100217.3,
  "max_drawdown_pct": 2.71,
- "realised_today": -377.56,
- "unrealised": 117.0,
- "net_since_start": -2399.31,
- "charges_total": 615.78,
- "week_net": -377.56,
+ "realised_today": -786.04,
+ "unrealised": 368.0,
+ "net_since_start": -2807.79,
+ "charges_total": 666.76,
+ "week_net": -786.04,
  "week_target": 1959.57,
  "positions": [
   {
    "day": "2026-12-21",
    "entry": 4673.7,
    "entry_time": "2026-12-21T09:52",
-   "last_bar": "2026-12-21T13:45:00",
+   "last_bar": "2026-12-21T14:00:00",
    "qty": 10,
    "signal_close": 4675.89990234375,
    "stop": 4649.3,
    "symbol": "TITAN",
    "target": 4722.5,
-   "ltp": 4707.89990234375,
-   "unrealised": 342.0,
+   "ltp": 4710.5,
+   "unrealised": 368.0,
    "risk": 244.0
-  },
-  {
-   "day": "2026-12-21",
-   "entry": 9658.0,
-   "entry_time": "2026-12-21T12:07",
-   "last_bar": "2026-12-21T13:45:00",
-   "qty": 5,
-   "signal_close": 9667.0,
-   "stop": 9591.5,
-   "symbol": "APOLLOHOSP",
-   "target": 9791.0,
-   "ltp": 9613.0,
-   "unrealised": -225.0,
-   "risk": 332.5
   }
  ],
- "runs_today": 19,
- "runs_expected": 20,
+ "runs_today": 20,
+ "runs_expected": 21,
  "stats": {
-  "trades": 12,
-  "win_rate": 0.25,
-  "avg_r": -0.57,
-  "profit_factor": 0.23,
+  "trades": 13,
+  "win_rate": 0.2308,
+  "avg_r": -0.62,
+  "profit_factor": 0.2,
   "best_day": 341.27,
   "worst_day": -1386.86
  },
@@ -75,7 +61,7 @@
   },
   {
    "date": "2026-12-21",
-   "net": -377.56
+   "net": -786.04
   }
  ],
  "weekly": [
@@ -86,7 +72,7 @@
   },
   {
    "week": "2026-W52",
-   "net": -377.56,
+   "net": -786.04,
    "target": 1959.57
   }
  ],
