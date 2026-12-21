@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-21T09:29",
+ "as_of": "2026-12-21T09:37",
  "status": "ok",
- "last_run": "2026-12-21T09:29",
+ "last_run": "2026-12-21T09:37",
  "halted": false,
  "stop_file": false,
  "errors": [],
@@ -17,8 +17,8 @@
  "week_net": 0.0,
  "week_target": 1959.57,
  "positions": [],
- "runs_today": 1,
- "runs_expected": 2,
+ "runs_today": 2,
+ "runs_expected": 3,
  "stats": {
   "trades": 11,
   "win_rate": 0.2727,
