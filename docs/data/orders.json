@@ -1483,5 +1483,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-22T09:37",
+  "symbol": "BSE",
+  "side": "BUY",
+  "qty": 11.0,
+  "price": 4313.6,
+  "value": 47449.6,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
  }
 ]
