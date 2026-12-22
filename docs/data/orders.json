@@ -1538,5 +1538,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-22T11:07",
+  "symbol": "ULTRACEMCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 11799.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-22T11:07",
+  "symbol": "POWERGRID",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 267.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
