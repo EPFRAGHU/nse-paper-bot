@@ -952,5 +952,11 @@
   "cash": 97402.12,
   "positions_value": 0.0,
   "equity": 97402.12
+ },
+ {
+  "time": "2026-12-22T15:07",
+  "cash": 97402.12,
+  "positions_value": 0.0,
+  "equity": 97402.12
  }
 ]
