@@ -1560,5 +1560,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-22T11:05",
+  "symbol": "ADANIENT",
+  "side": "SELL",
+  "qty": 21.0,
+  "price": 2271.3,
+  "value": 47697.3,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
  }
 ]
