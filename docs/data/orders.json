@@ -1582,5 +1582,16 @@
   "type": "LIMIT",
   "status": "FILLED",
   "reason": "target"
+ },
+ {
+  "time": "2026-12-22T14:37",
+  "symbol": "COALINDIA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 386.95,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
