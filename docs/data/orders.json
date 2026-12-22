@@ -1494,5 +1494,27 @@
   "type": "MARKET",
   "status": "FILLED",
   "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-22T09:40",
+  "symbol": "BSE",
+  "side": "SELL",
+  "qty": 11.0,
+  "price": 4288.8,
+  "value": 47176.8,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-22T09:52",
+  "symbol": "TITAN",
+  "side": "BUY",
+  "qty": 10.0,
+  "price": 4762.4,
+  "value": 47624.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:35"
  }
 ]
