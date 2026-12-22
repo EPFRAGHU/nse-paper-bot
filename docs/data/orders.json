@@ -1571,5 +1571,16 @@
   "type": "SL-M",
   "status": "FILLED",
   "reason": "stop"
+ },
+ {
+  "time": "2026-12-22T13:50",
+  "symbol": "TITAN",
+  "side": "SELL",
+  "qty": 10.0,
+  "price": 4798.6,
+  "value": 47986.0,
+  "type": "LIMIT",
+  "status": "FILLED",
+  "reason": "target"
  }
 ]
