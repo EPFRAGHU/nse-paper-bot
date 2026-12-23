@@ -1879,5 +1879,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T12:52",
+  "symbol": "ICICIBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1630.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
