@@ -1769,5 +1769,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T10:22",
+  "symbol": "ASIANPAINT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2474.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
