@@ -1824,5 +1824,16 @@
   "type": "LIMIT",
   "status": "FILLED",
   "reason": "target"
+ },
+ {
+  "time": "2026-12-23T12:07",
+  "symbol": "HDFCLIFE",
+  "side": "BUY",
+  "qty": 84.0,
+  "price": 589.0,
+  "value": 49476.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 11:55"
  }
 ]
