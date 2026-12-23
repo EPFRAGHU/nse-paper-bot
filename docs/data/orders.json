@@ -1857,5 +1857,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T12:37",
+  "symbol": "LT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4268.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T12:37",
+  "symbol": "TMPV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 252.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
