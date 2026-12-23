@@ -1593,5 +1593,126 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "ETERNAL",
+  "side": "BUY",
+  "qty": 125.0,
+  "price": 399.85,
+  "value": 49981.25,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:45"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "AXISBANK",
+  "side": "BUY",
+  "qty": 33.0,
+  "price": 1407.1,
+  "value": 46434.3,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:35"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "M&M",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3490.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "DRREDDY",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1351.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "CIPLA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1537.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "SUNPHARMA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2164.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "BAJAJ-AUTO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 10389.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "MAXHEALTH",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1131.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "ADANIPORTS",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1825.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "ONGC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 216.76,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T09:52",
+  "symbol": "BAJAJFINSV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1831.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
