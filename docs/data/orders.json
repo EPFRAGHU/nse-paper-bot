@@ -1901,5 +1901,38 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T14:22",
+  "symbol": "HDFCBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 865.55,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T14:22",
+  "symbol": "SHRIRAMFIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 872.45,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T14:22",
+  "symbol": "SBIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1089.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
