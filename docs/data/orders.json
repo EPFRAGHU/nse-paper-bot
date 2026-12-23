@@ -1890,5 +1890,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T13:07",
+  "symbol": "TITAN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4828.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
