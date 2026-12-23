@@ -1934,5 +1934,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-23T15:00",
+  "symbol": "AXISBANK",
+  "side": "SELL",
+  "qty": 33.0,
+  "price": 1405.0999755859375,
+  "value": 46368.3,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-23T15:00",
+  "symbol": "HDFCLIFE",
+  "side": "SELL",
+  "qty": 84.0,
+  "price": 588.0,
+  "value": 49392.0,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
  }
 ]

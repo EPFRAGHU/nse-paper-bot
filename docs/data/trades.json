@@ -250,5 +250,33 @@
   "charges": 53.39,
   "net": 559.11,
   "r": 1.83
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "AXISBANK",
+  "qty": 33.0,
+  "entry_time": "2026-12-23T09:52",
+  "entry_price": 1407.1,
+  "exit_time": "2026-12-23T15:00",
+  "exit_price": 1405.0999755859375,
+  "exit_reason": "flat-by 15:00",
+  "gross": -66.0,
+  "charges": 49.2,
+  "net": -115.2,
+  "r": -0.33
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "HDFCLIFE",
+  "qty": 84.0,
+  "entry_time": "2026-12-23T12:07",
+  "entry_price": 589.0,
+  "exit_time": "2026-12-23T15:00",
+  "exit_price": 588.0,
+  "exit_reason": "flat-by 15:00",
+  "gross": -84.0,
+  "charges": 52.41,
+  "net": -136.41,
+  "r": -0.36
  }
 ]
