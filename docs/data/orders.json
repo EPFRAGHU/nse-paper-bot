@@ -1813,5 +1813,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-23T10:55",
+  "symbol": "ETERNAL",
+  "side": "SELL",
+  "qty": 125.0,
+  "price": 404.75,
+  "value": 50593.75,
+  "type": "LIMIT",
+  "status": "FILLED",
+  "reason": "target"
  }
 ]

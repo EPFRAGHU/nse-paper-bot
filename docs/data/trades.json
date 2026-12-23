@@ -236,5 +236,19 @@
   "charges": 50.73,
   "net": 311.27,
   "r": 1.72
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "ETERNAL",
+  "qty": 125.0,
+  "entry_time": "2026-12-23T09:52",
+  "entry_price": 399.85,
+  "exit_time": "2026-12-23T10:55",
+  "exit_price": 404.75,
+  "exit_reason": "target",
+  "gross": 612.5,
+  "charges": 53.39,
+  "net": 559.11,
+  "r": 1.83
  }
 ]
