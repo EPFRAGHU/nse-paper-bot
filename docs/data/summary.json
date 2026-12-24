@@ -1,46 +1,31 @@
 {
- "as_of": "2026-12-24T14:52",
+ "as_of": "2026-12-24T15:07",
  "status": "ok",
- "last_run": "2026-12-24T14:52",
+ "last_run": "2026-12-24T15:07",
  "halted": false,
  "stop_file": false,
  "errors": [],
  "capital": 100000.0,
- "cash": 48293.98,
- "equity": 96398.98,
+ "cash": 96376.52,
+ "equity": 96376.52,
  "peak": 100217.3,
  "max_drawdown_pct": 3.91,
- "realised_today": -1481.64,
- "unrealised": 171.0,
- "net_since_start": -3772.02,
- "charges_total": 1123.99,
- "week_net": -1750.27,
+ "realised_today": -1333.1,
+ "unrealised": 0,
+ "net_since_start": -3623.48,
+ "charges_total": 1174.95,
+ "week_net": -1601.73,
  "week_target": 1959.57,
- "positions": [
-  {
-   "day": "2026-12-24",
-   "entry": 3195.6,
-   "entry_time": "2026-12-24T09:52",
-   "last_bar": "2026-12-24T14:45:00",
-   "qty": 15,
-   "signal_close": 3198.0,
-   "stop": 3179.0,
-   "symbol": "TRENT",
-   "target": 3228.8,
-   "ltp": 3207.0,
-   "unrealised": 171.0,
-   "risk": 249.0
-  }
- ],
- "runs_today": 24,
- "runs_expected": 24,
+ "positions": [],
+ "runs_today": 25,
+ "runs_expected": 25,
  "stats": {
-  "trades": 22,
-  "win_rate": 0.2727,
-  "avg_r": -0.39,
-  "profit_factor": 0.35,
+  "trades": 23,
+  "win_rate": 0.3043,
+  "avg_r": -0.34,
+  "profit_factor": 0.37,
   "best_day": 341.27,
-  "worst_day": -1481.64
+  "worst_day": -1386.86
  },
  "daily": [
   {
@@ -73,7 +58,7 @@
   },
   {
    "date": "2026-12-24",
-   "net": -1481.64
+   "net": -1333.1
   }
  ],
  "weekly": [
@@ -84,7 +69,7 @@
   },
   {
    "week": "2026-W52",
-   "net": -1750.27,
+   "net": -1601.73,
    "target": 1959.57
   }
  ],

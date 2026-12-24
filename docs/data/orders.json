@@ -2132,5 +2132,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-24T15:00",
+  "symbol": "TRENT",
+  "side": "SELL",
+  "qty": 15.0,
+  "price": 3208.89990234375,
+  "value": 48133.5,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
  }
 ]

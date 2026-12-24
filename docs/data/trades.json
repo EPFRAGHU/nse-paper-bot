@@ -306,5 +306,19 @@
   "charges": 48.63,
   "net": -986.63,
   "r": -1.08
+ },
+ {
+  "date": "2026-12-24",
+  "symbol": "TRENT",
+  "qty": 15.0,
+  "entry_time": "2026-12-24T09:52",
+  "entry_price": 3195.6,
+  "exit_time": "2026-12-24T15:00",
+  "exit_price": 3208.89990234375,
+  "exit_reason": "flat-by 15:00",
+  "gross": 199.5,
+  "charges": 50.96,
+  "net": 148.54,
+  "r": 0.6
  }
 ]
