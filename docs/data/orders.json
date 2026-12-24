@@ -1956,5 +1956,60 @@
   "type": "SQUARE-OFF",
   "status": "FILLED",
   "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-24T09:37",
+  "symbol": "ADANIENT",
+  "side": "BUY",
+  "qty": 20.0,
+  "price": 2321.0,
+  "value": 46420.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-24T09:37",
+  "symbol": "ADANIPORTS",
+  "side": "BUY",
+  "qty": 27.0,
+  "price": 1833.5,
+  "value": 49504.5,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-24T09:37",
+  "symbol": "HINDALCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 920.55,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-24T09:37",
+  "symbol": "KOTAKBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 515.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-24T09:37",
+  "symbol": "NTPC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 321.45,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
