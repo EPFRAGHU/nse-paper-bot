@@ -2110,5 +2110,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-24T12:07",
+  "symbol": "BAJAJ-AUTO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 10416.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
