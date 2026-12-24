@@ -2011,5 +2011,49 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-24T09:35",
+  "symbol": "ADANIPORTS",
+  "side": "SELL",
+  "qty": 27.0,
+  "price": 1817.1,
+  "value": 49061.7,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-24T09:52",
+  "symbol": "TRENT",
+  "side": "BUY",
+  "qty": 15.0,
+  "price": 3195.6,
+  "value": 47934.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:40"
+ },
+ {
+  "time": "2026-12-24T09:52",
+  "symbol": "HDFCLIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 590.55,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-24T09:52",
+  "symbol": "SBILIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1747.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]

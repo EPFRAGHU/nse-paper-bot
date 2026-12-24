@@ -278,5 +278,19 @@
   "charges": 52.41,
   "net": -136.41,
   "r": -0.36
+ },
+ {
+  "date": "2026-12-24",
+  "symbol": "ADANIPORTS",
+  "qty": 27.0,
+  "entry_time": "2026-12-24T09:37",
+  "entry_price": 1833.5,
+  "exit_time": "2026-12-24T09:35",
+  "exit_price": 1817.1,
+  "exit_reason": "stop",
+  "gross": -442.8,
+  "charges": 52.21,
+  "net": -495.01,
+  "r": -1.19
  }
 ]
