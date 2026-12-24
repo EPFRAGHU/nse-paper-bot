@@ -2088,5 +2088,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-24T11:22",
+  "symbol": "TMPV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 253.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
