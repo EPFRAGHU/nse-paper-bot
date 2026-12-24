@@ -2077,5 +2077,16 @@
   "type": "SL-M",
   "status": "FILLED",
   "reason": "stop"
+ },
+ {
+  "time": "2026-12-24T11:07",
+  "symbol": "INDIGO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 5480.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
