@@ -2143,5 +2143,60 @@
   "type": "SQUARE-OFF",
   "status": "FILLED",
   "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-28T09:37",
+  "symbol": "DRREDDY",
+  "side": "BUY",
+  "qty": 36.0,
+  "price": 1357.7,
+  "value": 48877.2,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-28T09:37",
+  "symbol": "KOTAKBANK",
+  "side": "BUY",
+  "qty": 92.0,
+  "price": 511.05,
+  "value": 47016.6,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-28T09:37",
+  "symbol": "SUNPHARMA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2144.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-28T09:37",
+  "symbol": "MAXHEALTH",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1102.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-28T09:37",
+  "symbol": "GRASIM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3106.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
