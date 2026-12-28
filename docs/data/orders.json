@@ -2231,5 +2231,104 @@
   "type": "SL-M",
   "status": "FILLED",
   "reason": "stop"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "RELIANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1236.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "stale"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "SBIN",
+  "side": "BUY",
+  "qty": 43.0,
+  "price": 1093.8,
+  "value": 47033.4,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 10:15"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "BHARTIARTL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1944.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "INDIGO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 5335.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "BAJFINANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1080.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "NTPC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 317.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "ULTRACEMCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 11790.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "HINDUNILVR",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2129.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:22",
+  "symbol": "ASIANPAINT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2479.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
