@@ -2506,5 +2506,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T11:52",
+  "symbol": "LT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4230.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
