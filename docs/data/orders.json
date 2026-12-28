@@ -2528,5 +2528,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T12:52",
+  "symbol": "POWERGRID",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 268.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
