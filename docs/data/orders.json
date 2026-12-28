@@ -2198,5 +2198,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-28T09:52",
+  "symbol": "ITC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 296.85,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-28T09:52",
+  "symbol": "BAJAJFINSV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1815.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
