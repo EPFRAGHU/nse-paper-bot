@@ -2517,5 +2517,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T12:37",
+  "symbol": "HINDALCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 917.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
