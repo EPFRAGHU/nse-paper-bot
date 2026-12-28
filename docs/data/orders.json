@@ -2330,5 +2330,93 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:37",
+  "symbol": "ETERNAL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 412.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:37",
+  "symbol": "AXISBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1390.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:37",
+  "symbol": "JIOFIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 203.76,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:37",
+  "symbol": "M&M",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3471.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:37",
+  "symbol": "TMPV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 249.38,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:37",
+  "symbol": "APOLLOHOSP",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 9530.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:37",
+  "symbol": "SBILIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1740.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T10:37",
+  "symbol": "HDFCLIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 585.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
