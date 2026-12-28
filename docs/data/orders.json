@@ -2462,5 +2462,49 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T11:07",
+  "symbol": "HDFCBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 861.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T11:07",
+  "symbol": "ADANIPORTS",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1827.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T11:07",
+  "symbol": "EICHERMOT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 8379.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T11:07",
+  "symbol": "MARUTI",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 13284.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
