@@ -320,5 +320,19 @@
   "charges": 50.96,
   "net": 148.54,
   "r": 0.6
+ },
+ {
+  "date": "2026-12-28",
+  "symbol": "KOTAKBANK",
+  "qty": 92.0,
+  "entry_time": "2026-12-28T09:37",
+  "entry_price": 511.05,
+  "exit_time": "2026-12-28T10:00",
+  "exit_price": 508.0,
+  "exit_reason": "stop",
+  "gross": -280.6,
+  "charges": 49.68,
+  "net": -330.28,
+  "r": -1.31
  }
 ]

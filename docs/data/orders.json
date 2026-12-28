@@ -2220,5 +2220,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-28T10:00",
+  "symbol": "KOTAKBANK",
+  "side": "SELL",
+  "qty": 92.0,
+  "price": 508.0,
+  "value": 46736.0,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
  }
 ]
