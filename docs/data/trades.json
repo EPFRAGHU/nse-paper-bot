@@ -334,5 +334,33 @@
   "charges": 49.68,
   "net": -330.28,
   "r": -1.31
+ },
+ {
+  "date": "2026-12-28",
+  "symbol": "DRREDDY",
+  "qty": 36.0,
+  "entry_time": "2026-12-28T09:37",
+  "entry_price": 1357.7,
+  "exit_time": "2026-12-28T15:00",
+  "exit_price": 1354.4000244140625,
+  "exit_reason": "flat-by 15:00",
+  "gross": -118.8,
+  "charges": 51.76,
+  "net": -170.56,
+  "r": -0.18
+ },
+ {
+  "date": "2026-12-28",
+  "symbol": "SBIN",
+  "qty": 43.0,
+  "entry_time": "2026-12-28T10:22",
+  "entry_price": 1093.8,
+  "exit_time": "2026-12-28T15:00",
+  "exit_price": 1098.0999755859375,
+  "exit_reason": "flat-by 15:00",
+  "gross": 184.9,
+  "charges": 50.0,
+  "net": 134.9,
+  "r": 0.51
  }
 ]

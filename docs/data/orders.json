@@ -2539,5 +2539,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-28T15:00",
+  "symbol": "DRREDDY",
+  "side": "SELL",
+  "qty": 36.0,
+  "price": 1354.4000244140625,
+  "value": 48758.4,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2026-12-28T15:00",
+  "symbol": "SBIN",
+  "side": "SELL",
+  "qty": 43.0,
+  "price": 1098.0999755859375,
+  "value": 47218.3,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
  }
 ]
