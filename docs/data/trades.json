@@ -362,5 +362,19 @@
   "charges": 50.0,
   "net": 134.9,
   "r": 0.51
+ },
+ {
+  "date": "2026-12-29",
+  "symbol": "HDFCBANK",
+  "qty": 58.0,
+  "entry_time": "2026-12-29T10:12",
+  "entry_price": 861.85,
+  "exit_time": "2026-12-29T10:10",
+  "exit_price": 858.15,
+  "exit_reason": "stop",
+  "gross": -214.6,
+  "charges": 52.87,
+  "net": -267.47,
+  "r": -1.42
  }
 ]

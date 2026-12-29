@@ -2825,5 +2825,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-29T10:10",
+  "symbol": "HDFCBANK",
+  "side": "SELL",
+  "qty": 58.0,
+  "price": 858.15,
+  "value": 49772.7,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-29T10:22",
+  "symbol": "SUNPHARMA",
+  "side": "BUY",
+  "qty": 23.0,
+  "price": 2167.9,
+  "value": 49861.7,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 10:15"
  }
 ]
