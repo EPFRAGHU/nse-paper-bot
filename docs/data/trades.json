@@ -390,5 +390,19 @@
   "charges": 52.73,
   "net": -282.73,
   "r": -1.38
+ },
+ {
+  "date": "2026-12-29",
+  "symbol": "MARUTI",
+  "qty": 3.0,
+  "entry_time": "2026-12-29T10:12",
+  "entry_price": 13209.0,
+  "exit_time": "2026-12-29T10:40",
+  "exit_price": 13162.0,
+  "exit_reason": "stop",
+  "gross": -141.0,
+  "charges": 41.93,
+  "net": -182.93,
+  "r": -1.52
  }
 ]

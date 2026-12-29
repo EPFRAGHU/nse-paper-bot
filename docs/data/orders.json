@@ -2858,5 +2858,27 @@
   "type": "SL-M",
   "status": "FILLED",
   "reason": "stop"
+ },
+ {
+  "time": "2026-12-29T10:40",
+  "symbol": "MARUTI",
+  "side": "SELL",
+  "qty": 3.0,
+  "price": 13162.0,
+  "value": 39486.0,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-29T10:52",
+  "symbol": "TCS",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2494.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]

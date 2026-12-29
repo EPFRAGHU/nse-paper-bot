@@ -1,44 +1,29 @@
 {
- "as_of": "2026-12-29T10:37",
+ "as_of": "2026-12-29T10:52",
  "status": "ok",
- "last_run": "2026-12-29T10:37",
+ "last_run": "2026-12-29T10:52",
  "halted": false,
  "stop_file": false,
  "errors": [],
  "capital": 100000.0,
- "cash": 55833.38,
- "equity": 95403.38,
+ "cash": 95277.45,
+ "equity": 95277.45,
  "peak": 100217.3,
- "max_drawdown_pct": 4.8,
- "realised_today": -550.2,
- "unrealised": -57.0,
- "net_since_start": -4539.62,
- "charges_total": 1431.99,
- "week_net": -916.14,
+ "max_drawdown_pct": 4.93,
+ "realised_today": -733.13,
+ "unrealised": 0,
+ "net_since_start": -4722.55,
+ "charges_total": 1473.92,
+ "week_net": -1099.07,
  "week_target": 1927.53,
- "positions": [
-  {
-   "day": "2026-12-29",
-   "entry": 13209.0,
-   "entry_time": "2026-12-29T10:12",
-   "last_bar": "2026-12-29T10:30:00",
-   "qty": 3,
-   "signal_close": 13250.0,
-   "stop": 13169.0,
-   "symbol": "MARUTI",
-   "target": 13289.0,
-   "ltp": 13190.0,
-   "unrealised": -57.0,
-   "risk": 120.0
-  }
- ],
- "runs_today": 5,
- "runs_expected": 7,
+ "positions": [],
+ "runs_today": 6,
+ "runs_expected": 8,
  "stats": {
-  "trades": 28,
-  "win_rate": 0.2857,
-  "avg_r": -0.42,
-  "profit_factor": 0.34,
+  "trades": 29,
+  "win_rate": 0.2759,
+  "avg_r": -0.45,
+  "profit_factor": 0.33,
   "best_day": 341.27,
   "worst_day": -1386.86
  },
@@ -81,7 +66,7 @@
   },
   {
    "date": "2026-12-29",
-   "net": -550.2
+   "net": -733.13
   }
  ],
  "weekly": [
@@ -97,7 +82,7 @@
   },
   {
    "week": "2026-W53",
-   "net": -916.14,
+   "net": -1099.07,
    "target": 1927.53
   }
  ],
