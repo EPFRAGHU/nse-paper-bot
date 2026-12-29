@@ -376,5 +376,19 @@
   "charges": 52.87,
   "net": -267.47,
   "r": -1.42
+ },
+ {
+  "date": "2026-12-29",
+  "symbol": "SUNPHARMA",
+  "qty": 23.0,
+  "entry_time": "2026-12-29T10:22",
+  "entry_price": 2167.9,
+  "exit_time": "2026-12-29T10:30",
+  "exit_price": 2157.9,
+  "exit_reason": "stop",
+  "gross": -230.0,
+  "charges": 52.73,
+  "net": -282.73,
+  "r": -1.38
  }
 ]

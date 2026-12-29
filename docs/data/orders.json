@@ -2847,5 +2847,16 @@
   "type": "MARKET",
   "status": "FILLED",
   "reason": "breakout 10:15"
+ },
+ {
+  "time": "2026-12-29T10:30",
+  "symbol": "SUNPHARMA",
+  "side": "SELL",
+  "qty": 23.0,
+  "price": 2157.9,
+  "value": 49631.7,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
  }
 ]
