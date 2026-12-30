@@ -3166,5 +3166,60 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:50",
+  "symbol": "BSE",
+  "side": "SELL",
+  "qty": 11.0,
+  "price": 4188.8,
+  "value": 46076.8,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-30T10:07",
+  "symbol": "M&M",
+  "side": "BUY",
+  "qty": 13.0,
+  "price": 3500.5,
+  "value": 45506.5,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:50"
+ },
+ {
+  "time": "2026-12-30T10:07",
+  "symbol": "GRASIM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3152.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-30T10:07",
+  "symbol": "EICHERMOT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 8496.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-30T10:07",
+  "symbol": "SBILIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1755.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]

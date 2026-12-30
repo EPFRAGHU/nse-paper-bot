@@ -1,41 +1,27 @@
 {
- "as_of": "2026-12-30T09:52",
+ "as_of": "2026-12-30T10:07",
  "status": "ok",
- "last_run": "2026-12-30T09:52",
+ "last_run": "2026-12-30T10:07",
  "halted": false,
  "stop_file": false,
  "errors": [],
  "capital": 100000.0,
- "cash": 754.65,
- "equity": 95030.55,
+ "cash": 1275.91,
+ "equity": 94709.51,
  "peak": 100217.3,
- "max_drawdown_pct": 5.18,
- "realised_today": 0.0,
- "unrealised": -246.9,
- "net_since_start": -4722.55,
- "charges_total": 1473.92,
- "week_net": -1099.07,
+ "max_drawdown_pct": 5.5,
+ "realised_today": -462.64,
+ "unrealised": -105.3,
+ "net_since_start": -5185.19,
+ "charges_total": 1522.96,
+ "week_net": -1561.71,
  "week_target": 1927.53,
  "positions": [
   {
    "day": "2026-12-30",
-   "entry": 4226.4,
-   "entry_time": "2026-12-30T09:37",
-   "last_bar": "2026-12-30T09:45:00",
-   "qty": 11,
-   "signal_close": 4224.2001953125,
-   "stop": 4190.9,
-   "symbol": "BSE",
-   "target": 4297.4,
-   "ltp": 4211.39990234375,
-   "unrealised": -165.0,
-   "risk": 390.5
-  },
-  {
-   "day": "2026-12-30",
    "entry": 1231.6,
    "entry_time": "2026-12-30T09:37",
-   "last_bar": "2026-12-30T09:45:00",
+   "last_bar": "2026-12-30T10:00:00",
    "qty": 39,
    "signal_close": 1230.9000244140625,
    "stop": 1224.5,
@@ -44,15 +30,29 @@
    "ltp": 1229.5,
    "unrealised": -81.9,
    "risk": 276.9
+  },
+  {
+   "day": "2026-12-30",
+   "entry": 3500.5,
+   "entry_time": "2026-12-30T10:07",
+   "last_bar": "2026-12-30T10:00:00",
+   "qty": 13,
+   "signal_close": 3507.699951171875,
+   "stop": 3472.6,
+   "symbol": "M&M",
+   "target": 3556.3,
+   "ltp": 3498.699951171875,
+   "unrealised": -23.4,
+   "risk": 362.7
   }
  ],
- "runs_today": 4,
- "runs_expected": 4,
+ "runs_today": 5,
+ "runs_expected": 5,
  "stats": {
-  "trades": 29,
-  "win_rate": 0.2759,
-  "avg_r": -0.45,
-  "profit_factor": 0.33,
+  "trades": 30,
+  "win_rate": 0.2667,
+  "avg_r": -0.48,
+  "profit_factor": 0.31,
   "best_day": 341.27,
   "worst_day": -1386.86
  },
@@ -96,6 +96,10 @@
   {
    "date": "2026-12-29",
    "net": -733.13
+  },
+  {
+   "date": "2026-12-30",
+   "net": -462.64
   }
  ],
  "weekly": [
@@ -111,7 +115,7 @@
   },
   {
    "week": "2026-W53",
-   "net": -1099.07,
+   "net": -1561.71,
    "target": 1927.53
   }
  ],

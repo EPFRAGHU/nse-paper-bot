@@ -404,5 +404,19 @@
   "charges": 41.93,
   "net": -182.93,
   "r": -1.52
+ },
+ {
+  "date": "2026-12-30",
+  "symbol": "BSE",
+  "qty": 11.0,
+  "entry_time": "2026-12-30T09:37",
+  "entry_price": 4226.4,
+  "exit_time": "2026-12-30T09:50",
+  "exit_price": 4188.8,
+  "exit_reason": "stop",
+  "gross": -413.6,
+  "charges": 49.04,
+  "net": -462.64,
+  "r": -1.18
  }
 ]
