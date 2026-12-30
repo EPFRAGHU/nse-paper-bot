@@ -3243,5 +3243,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-30T10:25",
+  "symbol": "M&M",
+  "side": "SELL",
+  "qty": 13.0,
+  "price": 3470.8,
+  "value": 45120.4,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
  }
 ]
