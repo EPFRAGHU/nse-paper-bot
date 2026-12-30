@@ -3265,5 +3265,16 @@
   "type": "SL-M",
   "status": "FILLED",
   "reason": "stop"
+ },
+ {
+  "time": "2026-12-30T14:52",
+  "symbol": "SUNPHARMA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2166.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
