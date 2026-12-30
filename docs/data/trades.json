@@ -432,5 +432,19 @@
   "charges": 48.01,
   "net": -434.11,
   "r": -1.2
+ },
+ {
+  "date": "2026-12-30",
+  "symbol": "RELIANCE",
+  "qty": 39.0,
+  "entry_time": "2026-12-30T09:37",
+  "entry_price": 1231.6,
+  "exit_time": "2026-12-30T11:10",
+  "exit_price": 1223.8,
+  "exit_reason": "stop",
+  "gross": -304.2,
+  "charges": 50.74,
+  "net": -354.94,
+  "r": -1.28
  }
 ]

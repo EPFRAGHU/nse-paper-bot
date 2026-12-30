@@ -3254,5 +3254,16 @@
   "type": "SL-M",
   "status": "FILLED",
   "reason": "stop"
+ },
+ {
+  "time": "2026-12-30T11:10",
+  "symbol": "RELIANCE",
+  "side": "SELL",
+  "qty": 39.0,
+  "price": 1223.8,
+  "value": 47728.2,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
  }
 ]
