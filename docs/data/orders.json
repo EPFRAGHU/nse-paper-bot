@@ -2902,5 +2902,148 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "BSE",
+  "side": "BUY",
+  "qty": 11.0,
+  "price": 4226.4,
+  "value": 46490.4,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "RELIANCE",
+  "side": "BUY",
+  "qty": 39.0,
+  "price": 1231.6,
+  "value": 48032.4,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "BHARTIARTL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1963.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "BAJFINANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1107.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "SBIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1092.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "MARUTI",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 13173.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "APOLLOHOSP",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 9559.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "CIPLA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1528.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "MAXHEALTH",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1119.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "TATACONSUM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1100.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "ONGC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 217.05,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "DRREDDY",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1364.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:37",
+  "symbol": "NESTLEIND",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1298.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
