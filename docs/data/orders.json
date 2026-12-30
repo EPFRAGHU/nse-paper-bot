@@ -3045,5 +3045,126 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "INDIGO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 5441.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "BEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 403.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "LT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4235.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "BAJAJFINSV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1869.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "ADANIPORTS",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1849.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "KOTAKBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 523.65,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "TITAN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4815.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "TECHM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 915.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "COALINDIA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 387.25,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "NTPC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 319.85,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-30T09:52",
+  "symbol": "ULTRACEMCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 11866.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
