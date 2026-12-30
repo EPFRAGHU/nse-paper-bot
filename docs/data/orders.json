@@ -3221,5 +3221,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-30T10:22",
+  "symbol": "AXISBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1412.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-30T10:22",
+  "symbol": "HDFCLIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 594.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
