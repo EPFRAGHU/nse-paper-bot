@@ -3540,5 +3540,27 @@
   "type": "MARKET",
   "status": "FILLED",
   "reason": "breakout 12:00"
+ },
+ {
+  "time": "2026-12-31T12:52",
+  "symbol": "BEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 400.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T12:52",
+  "symbol": "HDFCLIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 577.05,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
