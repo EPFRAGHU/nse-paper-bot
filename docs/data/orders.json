@@ -3518,5 +3518,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T11:45",
+  "symbol": "BAJAJ-AUTO",
+  "side": "SELL",
+  "qty": 4.0,
+  "price": 10627.0,
+  "value": 42508.0,
+  "type": "LIMIT",
+  "status": "FILLED",
+  "reason": "target"
  }
 ]

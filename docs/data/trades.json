@@ -446,5 +446,19 @@
   "charges": 50.74,
   "net": -354.94,
   "r": -1.28
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "BAJAJ-AUTO",
+  "qty": 4.0,
+  "entry_time": "2026-12-31T09:37",
+  "entry_price": 10455.0,
+  "exit_time": "2026-12-31T11:45",
+  "exit_price": 10627.0,
+  "exit_reason": "target",
+  "gross": 688.0,
+  "charges": 44.79,
+  "net": 643.21,
+  "r": 1.87
  }
 ]
