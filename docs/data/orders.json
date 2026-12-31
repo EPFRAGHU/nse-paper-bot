@@ -3342,5 +3342,38 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T09:52",
+  "symbol": "RELIANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1221.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T09:52",
+  "symbol": "TATASTEEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 156.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T09:52",
+  "symbol": "ASIANPAINT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2423.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
