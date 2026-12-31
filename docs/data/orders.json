@@ -3485,5 +3485,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:52",
+  "symbol": "TCS",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2506.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:52",
+  "symbol": "COALINDIA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 384.55,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
