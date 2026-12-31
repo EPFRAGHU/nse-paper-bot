@@ -474,5 +474,19 @@
   "charges": 52.13,
   "net": -586.73,
   "r": -1.16
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "SBILIFE",
+  "qty": 26.0,
+  "entry_time": "2026-12-31T12:07",
+  "entry_price": 1728.5,
+  "exit_time": "2026-12-31T13:45",
+  "exit_price": 1715.7,
+  "exit_reason": "stop",
+  "gross": -332.8,
+  "charges": 47.44,
+  "net": -380.24,
+  "r": -1.23
  }
 ]

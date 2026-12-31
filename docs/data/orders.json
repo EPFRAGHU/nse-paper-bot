@@ -3672,5 +3672,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:45",
+  "symbol": "SBILIFE",
+  "side": "SELL",
+  "qty": 26.0,
+  "price": 1715.7,
+  "value": 44608.2,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
  }
 ]
