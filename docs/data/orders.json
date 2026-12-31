@@ -3430,5 +3430,49 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:22",
+  "symbol": "BSE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4106.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:22",
+  "symbol": "BAJFINANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1095.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:22",
+  "symbol": "SHRIRAMFIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 837.45,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:22",
+  "symbol": "M&M",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3418.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
