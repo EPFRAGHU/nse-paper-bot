@@ -3529,5 +3529,16 @@
   "type": "LIMIT",
   "status": "FILLED",
   "reason": "target"
+ },
+ {
+  "time": "2026-12-31T12:07",
+  "symbol": "SBILIFE",
+  "side": "BUY",
+  "qty": 26.0,
+  "price": 1728.5,
+  "value": 44941.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 12:00"
  }
 ]
