@@ -3562,5 +3562,49 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:07",
+  "symbol": "HDFCBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 845.85,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:07",
+  "symbol": "ETERNAL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 413.35,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:07",
+  "symbol": "AXISBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1399.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:07",
+  "symbol": "TECHM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 914.45,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
