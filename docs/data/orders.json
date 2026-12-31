@@ -3606,5 +3606,71 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:15",
+  "symbol": "HINDALCO",
+  "side": "SELL",
+  "qty": 54.0,
+  "price": 906.35,
+  "value": 48942.9,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2026-12-31T13:22",
+  "symbol": "CIPLA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1504.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:22",
+  "symbol": "MARUTI",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 12911.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:22",
+  "symbol": "ITC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 296.15,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:22",
+  "symbol": "BAJAJFINSV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1814.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T13:22",
+  "symbol": "NESTLEIND",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1289.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]

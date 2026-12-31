@@ -460,5 +460,19 @@
   "charges": 44.79,
   "net": 643.21,
   "r": 1.87
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "HINDALCO",
+  "qty": 54.0,
+  "entry_time": "2026-12-31T09:37",
+  "entry_price": 916.25,
+  "exit_time": "2026-12-31T13:15",
+  "exit_price": 906.35,
+  "exit_reason": "stop",
+  "gross": -534.6,
+  "charges": 52.13,
+  "net": -586.73,
+  "r": -1.16
  }
 ]
