@@ -3683,5 +3683,27 @@
   "type": "SL-M",
   "status": "FILLED",
   "reason": "stop"
+ },
+ {
+  "time": "2026-12-31T14:37",
+  "symbol": "SBIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1080.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T14:37",
+  "symbol": "BHARTIARTL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1956.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
