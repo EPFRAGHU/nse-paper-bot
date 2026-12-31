@@ -3375,5 +3375,60 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:07",
+  "symbol": "ADANIENT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2237.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:07",
+  "symbol": "JIOFIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 197.51,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:07",
+  "symbol": "INDIGO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 5352.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:07",
+  "symbol": "TRENT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3317.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:07",
+  "symbol": "ADANIPORTS",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1841.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
