@@ -3276,5 +3276,71 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2026-12-31T09:37",
+  "symbol": "BAJAJ-AUTO",
+  "side": "BUY",
+  "qty": 4.0,
+  "price": 10455.0,
+  "value": 41820.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-31T09:37",
+  "symbol": "HINDALCO",
+  "side": "BUY",
+  "qty": 54.0,
+  "price": 916.25,
+  "value": 49477.5,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2026-12-31T09:37",
+  "symbol": "KOTAKBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 516.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T09:37",
+  "symbol": "EICHERMOT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 8420.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T09:37",
+  "symbol": "JSWSTEEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1310.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T09:37",
+  "symbol": "HCLTECH",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1414.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
