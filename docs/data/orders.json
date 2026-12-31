@@ -3474,5 +3474,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2026-12-31T10:37",
+  "symbol": "TATACONSUM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1078.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
