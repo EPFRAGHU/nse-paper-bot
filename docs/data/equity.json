@@ -2038,5 +2038,11 @@
   "cash": 216.7,
   "positions_value": 93692.1,
   "equity": 93908.8
+ },
+ {
+  "time": "2027-01-01T13:37",
+  "cash": 216.7,
+  "positions_value": 93509.4,
+  "equity": 93726.1
  }
 ]
