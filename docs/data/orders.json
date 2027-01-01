@@ -4112,5 +4112,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T13:55",
+  "symbol": "ICICIBANK",
+  "side": "SELL",
+  "qty": 29.0,
+  "price": 1626.6,
+  "value": 47171.4,
+  "type": "SL-M",
+  "status": "FILLED",
+  "reason": "stop"
+ },
+ {
+  "time": "2027-01-01T14:07",
+  "symbol": "SUNPHARMA",
+  "side": "BUY",
+  "qty": 22.0,
+  "price": 2145.0,
+  "value": 47190.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 14:00"
  }
 ]

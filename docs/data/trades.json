@@ -488,5 +488,19 @@
   "charges": 47.44,
   "net": -380.24,
   "r": -1.23
+ },
+ {
+  "date": "2027-01-01",
+  "symbol": "ICICIBANK",
+  "qty": 29.0,
+  "entry_time": "2027-01-01T09:37",
+  "entry_price": 1634.7,
+  "exit_time": "2027-01-01T13:55",
+  "exit_price": 1626.6,
+  "exit_reason": "stop",
+  "gross": -234.9,
+  "charges": 50.12,
+  "net": -285.02,
+  "r": -1.37
  }
 ]
