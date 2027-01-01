@@ -3870,5 +3870,82 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:22",
+  "symbol": "EICHERMOT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 8523.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:22",
+  "symbol": "BEL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 403.4,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:22",
+  "symbol": "TECHM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 921.2,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:22",
+  "symbol": "LT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4187.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:22",
+  "symbol": "KOTAKBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 517.7,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:22",
+  "symbol": "COALINDIA",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 387.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:22",
+  "symbol": "NTPC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 314.85,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
