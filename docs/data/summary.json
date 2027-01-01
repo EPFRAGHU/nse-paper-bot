@@ -1,24 +1,26 @@
 {
- "as_of": "2026-12-31T15:37",
+ "as_of": "2027-01-01T09:07",
  "status": "ok",
- "last_run": "2026-12-31T15:37",
+ "last_run": "2027-01-01T09:07",
  "halted": false,
  "stop_file": false,
- "errors": [],
+ "errors": [
+  "no NSE holiday list for 2027: weekends only"
+ ],
  "capital": 100000.0,
  "cash": 93702.0,
  "equity": 93702.0,
  "peak": 100217.3,
  "max_drawdown_pct": 6.5,
- "realised_today": -323.76,
+ "realised_today": 0.0,
  "unrealised": 0,
  "net_since_start": -6298.0,
  "charges_total": 1766.07,
  "week_net": -2674.52,
  "week_target": 1927.53,
  "positions": [],
- "runs_today": 27,
- "runs_expected": 27,
+ "runs_today": 1,
+ "runs_expected": 1,
  "stats": {
   "trades": 35,
   "win_rate": 0.2571,
@@ -94,5 +96,5 @@
    "target": 1927.53
   }
  ],
- "day": "2026-12-31"
+ "day": "2027-01-01"
 }
