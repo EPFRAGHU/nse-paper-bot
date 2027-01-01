@@ -4145,5 +4145,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2027-01-01T15:00",
+  "symbol": "BSE",
+  "side": "SELL",
+  "qty": 11.0,
+  "price": 4183.5,
+  "value": 46018.5,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
+ },
+ {
+  "time": "2027-01-01T15:00",
+  "symbol": "SUNPHARMA",
+  "side": "SELL",
+  "qty": 22.0,
+  "price": 2147.5,
+  "value": 47245.0,
+  "type": "SQUARE-OFF",
+  "status": "FILLED",
+  "reason": "flat-by 15:00"
  }
 ]

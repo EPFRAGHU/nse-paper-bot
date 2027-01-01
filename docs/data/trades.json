@@ -502,5 +502,33 @@
   "charges": 50.12,
   "net": -285.02,
   "r": -1.37
+ },
+ {
+  "date": "2027-01-01",
+  "symbol": "BSE",
+  "qty": 11.0,
+  "entry_time": "2027-01-01T09:37",
+  "entry_price": 4189.0,
+  "exit_time": "2027-01-01T15:00",
+  "exit_price": 4183.5,
+  "exit_reason": "flat-by 15:00",
+  "gross": -60.5,
+  "charges": 48.83,
+  "net": -109.33,
+  "r": -0.21
+ },
+ {
+  "date": "2027-01-01",
+  "symbol": "SUNPHARMA",
+  "qty": 22.0,
+  "entry_time": "2027-01-01T14:07",
+  "entry_price": 2145.0,
+  "exit_time": "2027-01-01T15:00",
+  "exit_price": 2147.5,
+  "exit_reason": "flat-by 15:00",
+  "gross": 55.0,
+  "charges": 50.08,
+  "net": 4.92,
+  "r": 0.02
  }
 ]
