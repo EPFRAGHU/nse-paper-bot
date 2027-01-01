@@ -3705,5 +3705,60 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "entry cap"
+ },
+ {
+  "time": "2027-01-01T09:37",
+  "symbol": "BSE",
+  "side": "BUY",
+  "qty": 11.0,
+  "price": 4189.0,
+  "value": 46079.0,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2027-01-01T09:37",
+  "symbol": "ICICIBANK",
+  "side": "BUY",
+  "qty": 29.0,
+  "price": 1634.7,
+  "value": 47406.3,
+  "type": "MARKET",
+  "status": "FILLED",
+  "reason": "breakout 09:30"
+ },
+ {
+  "time": "2027-01-01T09:37",
+  "symbol": "TITAN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 4743.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T09:37",
+  "symbol": "ASIANPAINT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2442.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T09:37",
+  "symbol": "TATACONSUM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1084.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
