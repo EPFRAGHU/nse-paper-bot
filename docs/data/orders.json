@@ -3826,5 +3826,49 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:07",
+  "symbol": "RELIANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1227.1,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:07",
+  "symbol": "M&M",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3469.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:07",
+  "symbol": "AXISBANK",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1403.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:07",
+  "symbol": "HDFCLIFE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 584.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
