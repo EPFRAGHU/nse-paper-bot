@@ -2014,5 +2014,11 @@
   "cash": 216.7,
   "positions_value": 93413.1,
   "equity": 93629.8
+ },
+ {
+  "time": "2027-01-01T12:37",
+  "cash": 216.7,
+  "positions_value": 93489.9,
+  "equity": 93706.6
  }
 ]
