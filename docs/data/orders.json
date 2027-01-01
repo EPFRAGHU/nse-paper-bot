@@ -4134,5 +4134,16 @@
   "type": "MARKET",
   "status": "FILLED",
   "reason": "breakout 14:00"
+ },
+ {
+  "time": "2027-01-01T14:52",
+  "symbol": "ONGC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 217.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "entry cap"
  }
 ]
