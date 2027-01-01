@@ -4046,5 +4046,49 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T11:37",
+  "symbol": "TRENT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3366.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T11:37",
+  "symbol": "BAJAJ-AUTO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 10870.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T11:37",
+  "symbol": "HINDALCO",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 909.65,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T11:37",
+  "symbol": "POWERGRID",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 271.6,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
