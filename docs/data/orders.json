@@ -3947,5 +3947,49 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:37",
+  "symbol": "ADANIENT",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2239.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:37",
+  "symbol": "MARUTI",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 13051.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:37",
+  "symbol": "TMPV",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 246.63,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:37",
+  "symbol": "SHRIRAMFIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 838.25,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
