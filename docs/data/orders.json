@@ -4024,5 +4024,27 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T11:22",
+  "symbol": "BAJFINANCE",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1097.5,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T11:22",
+  "symbol": "HINDUNILVR",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 2114.8,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
