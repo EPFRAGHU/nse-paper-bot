@@ -3991,5 +3991,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T10:52",
+  "symbol": "GRASIM",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 3129.9,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
