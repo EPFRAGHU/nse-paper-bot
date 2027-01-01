@@ -3760,5 +3760,71 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T09:52",
+  "symbol": "BHARTIARTL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1974.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T09:52",
+  "symbol": "ETERNAL",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 415.75,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T09:52",
+  "symbol": "JIOFIN",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 200.51,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T09:52",
+  "symbol": "ITC",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 297.95,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T09:52",
+  "symbol": "DRREDDY",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1320.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T09:52",
+  "symbol": "NESTLEIND",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 1292.3,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
