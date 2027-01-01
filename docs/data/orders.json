@@ -4101,5 +4101,16 @@
   "type": "MARKET",
   "status": "SKIPPED",
   "reason": "position cap"
+ },
+ {
+  "time": "2027-01-01T13:22",
+  "symbol": "APOLLOHOSP",
+  "side": "BUY",
+  "qty": 0.0,
+  "price": 9603.0,
+  "value": 0.0,
+  "type": "MARKET",
+  "status": "SKIPPED",
+  "reason": "position cap"
  }
 ]
